@@ -1,0 +1,626 @@
+﻿Order_ID,Order_Date,Customer_Name,Email,Phone,City,Category,Product,Quantity,Unit_Price,Discount,Payment_Method,Order_Status,Rating
+ORD-1492,02/02/2025,Khaled Zaki,khaled.zaki70@gmail.com,01587225893,Cairo,Electronics,Phone Case,two,120,5,Fawry,Delivered,4
+ORD-1416,2025-03-22,Mona Ibrahim,mona.ibrahim59@gmail.com,01542925010,Cairo,Beauty,Shampoo,5,150,20,Instapay,Delivered,5
+ORD-1142,2025-03-04,Rania Nabil,rania.nabil5@gmail.com,01083764520,Luxor,beauty,Perfume,2,1200,5%,Instapay,Delivered,4
+ORD-1018,01/04/2025,Rania Zaki,rania.zaki60@gmail.com,01253147379,Tanta,Fashion,Hoodie,2,700 EGP,,Cash on Delivery,Delivered,5
+ORD-1080,,Omar Samir,omar.samir82@gmail.com,01584577590,Mansoura,Beauty,Lipstick,2,,15,Vodafone Cash,Shipped,
+ORD-1358,2025-04-09,Khaled Zaki,khaled.zaki32@gmail.com,01536424809,Aswan,Beauty,Perfume,-2,1200,0%,Credit Card,Delivered,5
+ORD-1100,2025-07-30,Salma Nabil,,012629960,Giza,Books,Kids Story Book,2,120,5%,Fawry,Returned,4
+ORD-1112,25/04/2025,TAREK FAROUK,tarek.farouk57@gmail.com,,Aswan,Electronics,Phone Case,4,120,5,Credit Card,Returned,
+ORD-1519,,Rania Samir,,01549668349,Assiut,Beauty,Hair Dryer,5,800,10%,Fawry,Delivered,5
+ORD-1119,2025-05-12,Dina Zaki,dina.zaki48@gmail.com,01504358112,Luxor,Electronics,Bluetooth Speaker,2,700,0%,Credit Card,Delivered,5
+ORD-1344,21/05/2025,Dina Samir,dina.samir40@gmail.com,01288319213,Suez,Electronics,Smart Watch,2,110000,20,Cash on Delivery,Returned,4
+ORD-1482,21-Apr-2025,Ali Farouk,ali.farouk29@gmail.com,01238280405,Luxor,Beauty,Face Cream,2,350,10,Credit Card,Delivered,
+ORD-1022,2025-08-06,Sara Said,sara.said19@gmail.com,01299471746,Suez,Books,Self-Help Book,1,220,10%,Vodafone Cash,Shipped,4
+ORD-1088,03.19.2025,Ahmed Farouk,ahmed.farouk82@gmail.com,01206413836,Aswan,Books,Self-Help Book,1,220,5%,Instapay,Delivered,
+ORD-1282,2025-02-21,Ahmed Ibrahim,ahmed.ibrahim98@gmail.com,01131429001,mansoura,Electronics,Phone Case,4,120,,Instapay,Delivered,3
+ORD-1090,17/03/2025,Sara Mahmoud,sara.mahmoud7@gmail.com,01106788317,Giza,Fashion,Sneakers,1,1100,15,Cash on Delivery,Delivered,5
+ORD-1094,27-Sep-2025,Mona Samir,mona.samir44@gmail.com,01167528953,suez,fashion,T-Shirt,3,250,0%,Instapay,Delivered,5
+ORD-1277,2025-05-27,  Dina Fathy  ,dina.fathy24@gmail.com,01241108255,SUEZ,Home & Kitchen,Blender,5,900,0%,Credit Card,Delivered,5
+ORD-1061,2025-10-16,Tarek Zaki,tarek.zaki26@gmail.com,01287139718,Cairo,Home & Kitchen,Air Fryer,1,2400,0%,visa,Cancelled,4
+ORD-1290,2025-08-18,Nour Mahmoud,,015339912, Tanta ,Books,Kids Story Book,1,120,0,Cash on Delivery,Delivered,5
+ORD-1156,2025-12-19,Youssef Farouk,youssef.farouk6@gmail.com,01269998808, Cairo ,Books,Study Guide,3,300,20,Vodafone Cash,Returned,1
+ORD-1452,11-Jun-2025,Nour Adel,nour.adel5@gmail.com,012640830,Cairo,Books,Self-Help Book,2,220 EGP,,Instapay,Delivered,10
+ORD-1332,2025-06-22,  Khaled Fathy  ,,01276764722,Port Said,Home & Kitchen,Air Fryer,one,2400,10,Cash on Delivery,Delivered,5
+ORD-1576,18/07/2025,Mohamed Farouk,mohamed.farouk71@gmail.com,01223622033,Luxor,Home & Kitchen,Coffee Maker,2,1500,0%,,Returned,5
+ORD-1055,2025-06-19,Khaled Adel,khaled.adel93@gmail.com,01549930972, Luxor ,Electronics,Power Bank,1,450,,Instapay,Returned,2
+ORD-1025,2025-07-16,Hana Said,hana.said36@gmail.com,01284044997,Luxor,Books,Self-Help Book,2,220,10,  fawry,Cancelled,4
+ORD-1047,,MOHAMED SAMIR,mohamed.samir78@gmail.com,01251154479,cairo,Beauty,Hair Dryer,2,800,,Instapay,Returned,5
+ORD-1540,31-Jan-2025,  Salma Hassan  ,salma.hassan74gmail.com,01171152610,Suez,Beauty,Perfume,3,1200,10%,  fawry,Delivered,1
+ORD-1238,2025-04-06,RANIA HASSAN,rania.hassan40@gmail.com,01249822749,Mansoura,Books,Study Guide,2,300 EGP,0%,Cash on Delivery,Delivered,
+ORD-1092,08/05/2025,Rania Mahmoud,rania.mahmoud63@gmail.com,01264205930,Tanta,Fashion,Handbag,1,EGP 950,,COD,Shipped,3
+ORD-1314,12-Mar-2025,Mona Zaki,mona.zaki92@gmail.com,01566708061,Alexandria,Beauty,Perfume,5,1200,15%,Instapay,Delivered,4
+ORD-1483,2025-10-09,Omar Mahmoud,omar.mahmoud10@gmail.com,01561238595,Cairo,Home & Kitchen,Air Fryer,4,2400,10%,Credit Card,Delivered,4
+ORD-1283,22/02/2025,Hana Samir,,01562543617,Alexandria,Electronics ,Wireless Earbuds,2,42500,0%,Credit Card,Cancelled,2
+ORD-1013,11/12/2025,Rania Farouk,rania.farouk6@gmail.com,01076936763,Giza,Electronics,Smart Watch,2,2200,0%,Instapay,Shipped,
+ORD-1566,10/05/2025,Hana Fathy,hana.fathy86@gmail.com,01125606295,port said,Books,Kids Story Book,1,120,0,Credit Card,Delivered,4
+ORD-1382,2025-03-06,Youssef Samir,youssef.samir11@gmail.com,01168323035,Alexandria,Books,Kids Story Book,3,120,0%,Credit Card,Shipped,
+ORD-1558,08-Dec-2025,Hana Farouk,hana.farouk34@gmail.com,01031158760,Luxor,Fashion,Sneakers,1,1100,0%,Vodafone Cash,Cancelled,4
+ORD-1115,12.03.2025,Ali Zaki,ali.zaki90@gmail.com,01133945228,Port Said,Beauty,Face Cream,4,350,10,Instapay,Delivered,5
+ORD-1557,2025-12-02,  Salma Said  ,salma.said66@gmail.com,01087991962,Mansoura,Fashion,Sneakers,3,1100,0%,Vodafone Cash,Delivered,4
+ORD-1212,09/08/2025,Khaled Adel,khaled.adel56@gmail.com,01528703203,Aswan,Home & Kitchen,Bed Sheet Set,2,650,,Cash on Delivery,Delivered,5
+ORD-1438,09/09/2025,YOUSSEF SAMIR,youssef.samir33@gmail.com,01272239898,tanta,Beauty,Perfume,4,1200,15,Vodafone Cash,Delivered,2
+ORD-1430,2025-03-10,Mona Hassan,mona.hassan2@gmail.com,01042537337,Giza,Fashion,Sneakers,4,1100,0%,Credit Card,Delivered,3
+ORD-1240,2025-08-14,khaled mahmoud,khaled.mahmoud4@gmail.com,01142583230,Mansoura,Fashion,Sneakers,2,55000,15,Instapay,Returned,5
+ORD-1588,10-May-2025,Mohamed Adel,mohamed.adel66@gmail.com,01017972699,Luxor,Fashion,Handbag,2,950,,Credit Card,Cancelled,6
+ORD-1482,21-Apr-2025,Ali Farouk,ali.farouk29@gmail.com,01238280405,Luxor,Beauty,Face Cream,2,350,10,Credit Card,Delivered,
+ORD-1300,2025-04-03,Dina Said,dina.said81gmail.com,01257998028,ASSIUT,beauty,Face Cream,-2,350,0,Cash on Delivery,Cancelled,
+ORD-1515,2025-02-22,Mohamed Said,mohamed.said37@gmail.com,01233256238,alexandria,books,Kids Story Book,4,120,5,  fawry,Returned,4
+ORD-1250,21/04/2025,Hana Farouk,hana.farouk7@gmail.com,01064709006,Gizah,Home & Kitchen,Blender,1,900,15%,Credit Card,Cancelled,5
+ORD-1512,10/02/2025,Tarek Adel,tarek.adel68@gmail.com,01162130096, Assiut ,Fashion,Sneakers,1,1100,,Credit Card,Shipped,1
+ORD-1375,2025-12-12,Youssef Farouk,youssef.farouk74@gmail.com,01132342108,Alexandria,Fashion,Handbag,3,950,10,Credit Card,Returned,4
+ORD-1221,15-Oct-2025,Nour Mahmoud,,01228910771, Assiut ,Fashion,T-Shirt,2,250,5,Instapay,Delivered,3
+ORD-1550,2025-03-29,mostafa samir,mostafa.samir31@gmail.com,01102755821,port said,Fashion ,T-Shirt,4,250,,Cash on Delivery,Cancelled,5
+ORD-1138,2025-03-27,Mohamed Ibrahim,mohamed.ibrahim61gmail.com,01581149216,Aswan,electronics,Smart Watch,4,2200,0%,Instapay,Delivered,5
+ORD-1039,2025-11-18,Rania Fathy,rania.fathy58@gmail.com,01252717744,Aswan,Electronics,Smart Watch,5,"EGP 2,200",,Fawry,Returned,2
+ORD-1284,2025-05-27,Nour Nabil,nour.nabil34@gmail.com,01002252677,Aswan,Home & Kitchen ,Cookware Set,3,1800,,Credit Card,Delivered,5
+ORD-1101,02.08.2025,Youssef Farouk,youssef.farouk53@gmail.com,01208214862,Mansoura,home & kitchen,Bed Sheet Set,1,650,0%,Cash on Delivery,Cancelled,1
+ORD-1264,2025-04-18,Ali Hassan,ali.hassan23@gmail.com,01220865675,Suez,Home & Kitchen,Blender,2,900,15%,Vodafone Cash,Delivered,5
+ORD-1329,,Mona Hassan,mona.hassan20gmail.com,,Port Said,Home and Kitchen,Coffee Maker,1,1500,0%,Instapay,Returned,4
+ORD-1315,29/01/2025,Salma Ibrahim,salma.ibrahim13@gmail.com,01201980382,MANSOURA,Electronics,Wireless Earbuds,2,850,20%,Cash on Delivery,Shipped,1
+ORD-1399,2025-03-07,  Youssef Ibrahim  ,youssef.ibrahim5@gmail.com,01036957279,Tanta,beauty,Face Cream,1,350,5,Cash on Delivery,Delivered,1
+ORD-1581,21/07/2025,Nour Zaki,nour.zaki19@gmail.com,01179121211,Cairo,Home & Kitchen,Coffee Maker,2,1500,15%,Cash on Delivery,Returned,5
+ORD-1280,18/04/2025,Salma Mahmoud,salma.mahmoud48@gmail.com,01226945005,Tanta,Electronics,Smart Watch,1,2200,0%,Fawry,Delivered,2
+ORD-1074,,Rania Farouk,rania.farouk46@gmail.com,01556101438,ASWAN,Home & Kitchen,Cookware Set,1,1800,0%,Credit Card,Delivered,
+ORD-1020,2025-02-21,Sara Mahmoud,sara.mahmoud2@gmail.com,01008427109, Cairo ,Books ,Kids Story Book,2,120,0%,Cash on Delivery,Delivered,2
+ORD-1203,2025-05-20,Rania Zaki,rania.zaki27@gmail.com,01284685366,Aswan,Books,Kids Story Book,1,120,,Instapay,Returned,3
+ORD-1169,2025-11-10,MOSTAFA ADEL,mostafa.adel71gmail.com,01214036965,ALEXANDRIA,Books,Novel,4,180,20%,Credit Card,Cancelled,5
+ORD-1072,04.08.2025,Rania Ibrahim,rania.ibrahim32@gmail.com,01171240659,Mansoura,Beauty,Hair Dryer,2,800,5%,Vodafone Cash,Delivered,4
+ORD-1369,2025-06-24,Hana Zaki,hana.zaki57@gmail.com,01170587722,Mansora,Books,Self-Help Book,2,220,,Instapay,Delivered,3
+ORD-1252,02.22.2025,Mohamed Fathy,mohamed.fathy81@gmail.com,01152571509,Tanta,books,Study Guide,1,300,0%,Cash on Delivery,Delivered,1
+ORD-1094,27-Sep-2025,Mona Samir,mona.samir44@gmail.com,01167528953,suez,fashion,T-Shirt,3,250,0%,Instapay,Delivered,5
+ORD-1465,01/09/2025,Mostafa Hassan,mostafa.hassan63@gmail.com,, Tanta ,Fashion,T-Shirt,2,250,10%,Cash on Delivery,Cancelled,2
+ORD-1469,,mona hassan,mona.hassan2@gmail.com,01001529113,Assiut,Home & Kitchen,Coffee Maker,2,1500,20%,Instapay,Cancelled,1
+ORD-1146,29/12/2025,Khaled Adel,khaled.adel94@gmail.com,01181138633,Luxor,Beauty ,Hair Dryer,1,800,20%,Instapay,Delivered,5
+ORD-1346,2025-12-22,Mohamed Zaki,mohamed.zaki84gmail.com,01275639836,Tanta,Beauty,Lipstick,2,200,15%,Cash on Delivery,Cancelled,5
+ORD-1255,04/09/2025,Omar Samir,omar.samir98@gmail.com,01182467474,Assiut,Beauty,Face Cream,1,EGP 350,20,Vodafone Cash,Delivered,1
+ORD-1459,2025-12-15,Rania Farouk,,01196384526,Giza,Beauty,Perfume,2,1200,10%,Credit Card,Shipped,4
+ORD-1355,2025-08-27,Salma Ibrahim,salma.ibrahim52gmail.com,01229867076,Assiut,Books,Novel,1,180,0%,Credit Card,Delivered,
+ORD-1371,11.27.2025,rania adel,rania.adel91@gmail.com,01245056658,Suez,Beauty,Hair Dryer,1,800,5%,Fawry,Cancelled,5
+ORD-1004,27/02/2025,Rania Adel,rania.adel31@gmail.com,01071822782,Assiut,Beauty,Perfume,3,1200,,Credit Card,Delivered,4
+ORD-1132,2025-01-03,  Omar Zaki  ,omar.zaki10@gmail.com,01084894769,Mansoura,Beauty,Shampoo,2,150,0,Vodafone Cash,Shipped,5
+ORD-1530,2025-04-28,Hana Zaki,hana.zaki35@gmail.com,01140018167,Port Said,Beauty,Shampoo,3,150,,Cash on Delivery,Delivered,5
+ORD-1548,2025-01-02,Youssef Samir,youssef.samir21gmail.com,01150173654,Assiut,Fashion,T-Shirt,4,250,5%,cod,Shipped,3
+ORD-1086,2025-01-16,Omar Adel,omar.adel34@gmail.com,01077850792,Cairo,Home & Kitchen,Air Fryer,3,120000,20,Credit Card,Returned,1
+ORD-1420,19-Sep-2025,Ahmed Farouk,ahmed.farouk43@gmail.com,01557692778,Tanta,home & kitchen,Blender,1,900,0,Credit Card,Delivered,1
+ORD-1256,2025-11-25,Dina Hassan,dina.hassan16@gmail.com,01164587506,Alexandria,Beauty,Hair Dryer,1,800,,Credit Card,Delivered,3
+ORD-1383,14-Apr-2025,Omar Adel,omar.adel67@gmail.com,01552401484,Mansoura,Books,Study Guide,2,300,0,Credit Card,Delivered,3
+ORD-1235,07.28.2025,Salma Zaki,salma.zaki47@gmail.com,01104687506, Mansoura ,Home & Kitchen,Coffee Maker,-2,1500,,Cash on Delivery,Delivered,5
+ORD-1033,2025-09-20,Hana Farouk,hana.farouk6@gmail.com,01270076617,Suez,Beauty,Hair Dryer,1,800,5,Fawry,Delivered,
+ORD-1345,16-Feb-2025,Mostafa Nabil,mostafa.nabil42@gmail.com,01187675481,Alexandria,Fashion,Jeans,1,600,0%,Fawry,Shipped,2
+ORD-1441,01/07/2025,Nour Zaki,nour.zaki22@gmail.com,01031954196,Alexandria,Beauty,Shampoo,4,150 EGP,20,Credit Card,Delivered,3
+ORD-1495,2025-01-09,Youssef Adel,,012918911,Assiut,books,Kids Story Book,3,120,20%,Vodafone Cash,Delivered,5
+ORD-1393,2025-06-29,Youssef Ibrahim,youssef.ibrahim3@gmail.com,010512080,ASSIUT,Fashion,Jeans,1,600,0%,Vodafone Cash,Shipped,5
+ORD-1228,07.18.2025,mona zaki,mona.zaki86@gmail.com,01020948181,Alexandria,Books,Study Guide,2,300,5,Credit Card,Returned,1
+ORD-1023,29-Aug-2025,Mostafa Fathy,mostafa.fathy63@gmail.com,01555125674,Cairo,Electronics ,Smart Watch,5,2200,0%,Credit Card,Shipped,5
+ORD-1498,05-Aug-2025,Tarek Mahmoud,tarek.mahmoud79@gmail.com,012911650,Giza,Home & Kitchen,Cookware Set,3,1800,20,Cash on Delivery,Delivered,4
+ORD-1131,27/05/2025,Rania Fathy,rania.fathy90@gmail.com,01053021465,Port Said,Fashion,Handbag,-2,950,0,Credit Card,Delivered,2
+ORD-1308,31-May-2025,Mostafa Fathy,mostafa.fathy78@gmail.com,01031310094,Tanta,Beauty,Face Cream,2,350,5%,Vodafone Cash,Cancelled,4
+ORD-1120,2025-01-20,Ahmed Said,ahmed.said72@gmail.com,01266766506,Tanta,Beauty,Hair Dryer,1,800,0%,Fawry,Delivered,2
+ORD-1367,11/10/2025,Ahmed Nabil,ahmed.nabil32@gmail.com,01133720948,Suez,Electronics,Power Bank,1,450,20%,Cash on Delivery,Delivered,4
+ORD-1281,2025-04-15,Youssef Farouk,youssef.farouk56@gmail.com,01072722397,Mansoura,Home & Kitchen,Bed Sheet Set,4,650,0%,Instapay,Delivered,4
+ORD-1014,2025-11-10,Dina Zaki,dina.zaki21@gmail.com,01234873471,Luxor,Home & Kitchen,Coffee Maker,4,1500,20,Credit Card,Returned,3
+ORD-1079,30-Dec-2025,Khaled Said,khaled.said27@gmail.com,01298254494,Alexandria,Books,Kids Story Book,4,120,0%,Credit Card,Returned,1
+ORD-1211,2025-10-13,Mona Farouk,mona.farouk46@gmail.com,01004896465,Port Said,Electronics,Wireless Earbuds,1,850 EGP,0,COD,Delivered,5
+ORD-1077,2025-11-02,Omar Samir,omar.samir82@gmail.com,01182742257,Aswan,Beauty,Lipstick,1,200,10%,Credit Card,Delivered,5
+ORD-1110,2025-06-18,Khaled Adel,khaled.adel12@gmail.com,01066746762,Assiut,Fashion,Jeans,3,EGP 600,,Credit Card,Delivered,5
+ORD-1537,08-Jan-2025,Hana Hassan,hana.hassan74@gmail.com,01075585177, Port Said ,Fashion,Hoodie,2,700,,Credit Card,Delivered,2
+ORD-1117,04.14.2025,Sara Mahmoud,sara.mahmoud70@gmail.com,01147212281,suez,Electronics,Power Bank,5,450,,Vodafone Cash,Delivered,3
+ORD-1012,,Omar Mahmoud,omar.mahmoud38@gmail.com,01529946804,Alexandria,Home & Kitchen,Air Fryer,2,2400,15,Instapay,Delivered,5
+ORD-1032,2025-01-26,Mostafa Fathy,mostafa.fathy98@gmail.com,01152904228,tanta,books,Novel,-3,180,0%,Cash on Delivery,Delivered,4
+ORD-1359,24/04/2025,Nour Fathy,nour.fathy76@gmail.com,01578055557,ASSIUT,Electronics,Power Bank,1,450,,Vodafone Cash,Delivered,2
+ORD-1330,30-Aug-2025,Nour Farouk,nour.farouk38@gmail.com,01237513765,Alexandria,Electronics,Phone Case,5,EGP 120,0,Credit Card,Shipped,4
+ORD-1057,2025-07-22,Rania Said,rania.said37@gmail.com,01547338484,ASWAN,Books,Study Guide,3,300,20%,,Delivered,1
+ORD-1586,2025-05-20,TAREK SAID,tarek.said83@gmail.com,01021548158,port said,Electronics ,Wireless Earbuds,2,850,15,Credit Card,Returned,2
+ORD-1097,2025-03-20,AHMED SAMIR,ahmed.samir85@gmail.com,01003241714,Tanta,Books,Study Guide,1,300,0,Credit Card,Returned,5
+ORD-1195,2025-03-01,Youssef Mahmoud,youssef.mahmoud47@gmail.com,01224013223,giza,beauty,Perfume,1,1200,0%,Fawry,Delivered,5
+ORD-1306,2025-06-30,Salma Farouk,salma.farouk10@gmail.com,01037637153,Assiut,Home & Kitchen,Air Fryer,2,2400,15,Instapay,Delivered,
+ORD-1579,30/01/2025,Salma Mahmoud,salma.mahmoud11@gmail.com,01198472303,Alexandria,Home & Kitchen,Blender,1,900,0%,Cash on Delivery,Delivered,1
+ORD-1181,2025-09-25,Sara Said,sara.said5@gmail.com,01045608331,Alexandria,Fashion,Sneakers,5,1100,5,Credit Card,Cancelled,4
+ORD-1403,21/07/2025,Mohamed Zaki,mohamed.zaki39@gmail.com,01503358268, Mansoura ,Home & Kitchen,Blender,1,900 EGP,5,Credit Card,Returned,3
+ORD-1582,2025-12-22,Salma Farouk,salma.farouk46@gmail.com,01252951712,ALEXANDRIA,Beauty,Hair Dryer,1,800,20%,Vodafone Cash,Cancelled,1
+ORD-1439,06/04/2025,Nour Said,nour.said30@gmail.com,01148762303,Alexandria,Beauty,Hair Dryer,2,800,5%,Cash on Delivery,Delivered,
+ORD-1523,2025-06-17,Nour Mahmoud,nour.mahmoud7@gmail.com,01107536051,Luxor,Home & Kitchen,Air Fryer,3,2400,,Instapay,Shipped,5
+ORD-1377,2025-02-27,Ahmed Samir,ahmed.samir52@gmail.com,, Alexandria ,Home & Kitchen,Cookware Set,5,1800,0%,Credit Card,Returned,3
+ORD-1083,12/11/2025,Sara Ibrahim,sara.ibrahim18@gmail.com,01556523413,Mansoura,Fashion,Hoodie,5,700,20,Credit Card,Delivered,4
+ORD-1457,2025-01-12,Mona Said,mona.said18@gmail.com,01051145512,Suez,Home & Kitchen,Coffee Maker,1,"EGP 1,500",0%,Vodafone Cash,Delivered,2
+ORD-1497,06/11/2025,Youssef Hassan,youssef.hassan17@gmail.com,01262258660,Port Said,Books,Novel,1,180,,Vodafone Cash,Shipped,3
+ORD-1436,10.20.2025,  Youssef Ibrahim  ,youssef.ibrahim53@gmail.com,01123410346,Suez,Fashion,T-Shirt,2,250,20%,Vodafone Cash,Delivered,5
+ORD-1362,2025-01-12,Sara Said,sara.said61@gmail.com,01096883275,Mansoura,Books,Study Guide,3,300,10,Credit Card,Delivered,1
+ORD-1585,01/03/2025,Dina Samir,dina.samir20@gmail.com,01536372629,ASSIUT,Books,Kids Story Book,1,120,0%,Instapay,Returned,
+ORD-1016,2025-01-26,Mona Farouk,mona.farouk44@gmail.com,01541708053,Giza,beauty,Face Cream,2,350,5%,Vodafone Cash,Returned,3
+ORD-1128,17-Feb-2025,Mostafa Fathy,mostafa.fathy1@gmail.com,01586508637,Giza,Books,Novel,5,180,,Credit Card,Delivered,3
+ORD-1301,2025-05-21,Mohamed Mahmoud,mohamed.mahmoud84@gmail.com,01568634234,Tanta,Fashion,Sneakers,5,1100,0%,Fawry,Delivered,5
+ORD-1078,26-Apr-2025,Rania Nabil,rania.nabil99@gmail.com,01091485807,Giza,Electronics,Power Bank,2,22500,0%,Credit Card,Delivered,5
+ORD-1538,2025-03-25,Youssef Mahmoud,youssef.mahmoud10@gmail.com,01254218545,suez,Home & Kitchen,Blender,1,900,,  fawry,Delivered,5
+ORD-1477,2025-02-25,Sara Samir,sara.samir44@gmail.com,01532239982,Cairo,Books,Kids Story Book,2,120,0%,Vodafone Cash,Delivered,4
+ORD-1154,25-Oct-2025,Mostafa Adel,mostafa.adel68@gmail.com,01192518812, Tanta ,Fashion,Jeans,2,600,20%,Credit Card,Delivered,5
+ORD-1098,09-Dec-2025,Hana Samir,hana.samir76@gmail.com,01586879374,Alexandria,Electronics,Wireless Earbuds,3,850,20%,Credit Card,Delivered,3
+ORD-1027,2025-02-16,Rania Ibrahim,rania.ibrahim89gmail.com,01204556238,Aswan,Home & Kitchen,Blender,4,900,,  fawry,Delivered,5
+ORD-1541,,Ali Mahmoud,ali.mahmoud30@gmail.com,01569893652,Mansoura,Electronics,Phone Case,2,120,,Cash on Delivery,Delivered,
+ORD-1357,22/07/2025,  Mohamed Zaki  ,mohamed.zaki94@gmail.com,01257938970,Tanta,Electronics,Phone Case,2,120,,Cash on Delivery,Returned,2
+ORD-1481,2025-03-16,Omar Fathy,omar.fathy43@gmail.com,01299323123,Luxor,Books,Kids Story Book,3,120,10,Cash on Delivery,Cancelled,1
+ORD-1417,2025-03-09,Dina Ibrahim,dina.ibrahim14@gmail.com,01115551651,Tanta,Books,Novel,5,180,,Cash on Delivery,Cancelled,4
+ORD-1352,2025-12-14,Ahmed Farouk,ahmed.farouk65@gmail.com,01296902824,Giza,Home & Kitchen ,Coffee Maker,4,1500,0%,Fawry,Delivered,5
+ORD-1068,2025-09-15,  Dina Said  ,dina.said13@gmail.com,01254615679,Port Said,Home & Kitchen,Air Fryer,4,2400,,COD,Delivered,1
+ORD-1207,2025-06-08,Salma Ibrahim,salma.ibrahim31@gmail.com,01544134327,Assiut,Books,Study Guide,3,300,20%,Vodafone Cash,Shipped,5
+ORD-1496,2025-03-30,Dina Farouk,dina.farouk61@gmail.com,01036750094,Port Said,Electronics,Smart Watch,3,2200,10%,Instapay,Delivered,5
+ORD-1190,,Mohamed Nabil,mohamed.nabil18@gmail.com,01069375150,Port Said,Fashion,Handbag,3,950,15,Instapay,Shipped,5
+ORD-1165,2025-04-16,Mona Adel,mona.adel91@gmail.com,,Mansoura,Books,Novel,3,180,,Cash on Delivery,Returned,5
+ORD-1158,19-Sep-2025,hana samir,hana.samir22@gmail.com,01122206447,Port Said,Books,Study Guide,,300,,Credit Card,Delivered,1
+ORD-1084,04/05/2025,Khaled Ibrahim,khaled.ibrahim2@gmail.com,,Luxor,Beauty,Perfume,5,"EGP 1,200",15,Instapay,Shipped,
+ORD-1060,07/06/2025,Salma Zaki,salma.zaki91@gmail.com,01259332727,Suez,Electronics,Bluetooth Speaker,1,700,5%,Instapay,Cancelled,4
+ORD-1028,07/02/2025,Khaled Adel,khaled.adel55@gmail.com,01236713695,Tanta,Books,Self-Help Book,5,220,0,Credit Card,Shipped,1
+ORD-1539,,Mostafa Farouk,mostafa.farouk36@gmail.com,01182895400,Giza,Home & Kitchen,Coffee Maker,1,1500,,Vodafone Cash,Delivered,4
+ORD-1176,14/08/2025,Dina Farouk,dina.farouk23@gmail.com,01539174101, Tanta ,Home & Kitchen,Blender,-1,900,5,Instapay,Delivered,1
+ORD-1183,27-Oct-2025,Dina Samir,dina.samir79@gmail.com,01173543520,Suez,Electronics,Bluetooth Speaker,5,700,0%,Credit Card,Delivered,4
+ORD-1414,2025-12-29,Tarek Farouk,tarek.farouk61@gmail.com,01062951877,Cairo,Books,Self-Help Book,2,220,20%,Vodafone Cash,Delivered,4
+ORD-1366,13/07/2025,Mostafa Zaki,mostafa.zaki62gmail.com,01053433249,Assiut,Books,Kids Story Book,5,120,15,Vodafone Cash,Shipped,
+ORD-1086,2025-01-16,Omar Adel,omar.adel34@gmail.com,01077850792,Cairo,Home & Kitchen,Air Fryer,3,120000,20,Credit Card,Returned,1
+ORD-1215,03/07/2025,Mona Zaki,mona.zaki58@gmail.com,,Giza,Books,Self-Help Book,1,220,20,Fawry,Delivered,5
+ORD-1129,2025-09-25,Ahmed Samir,ahmed.samir89@gmail.com,01026944869,Tanta,Electronics,Phone Case,1,120,,Credit Card,Returned,5
+ORD-1456,31-Oct-2025,Youssef Zaki,youssef.zaki93@gmail.com,,Giza,Books,Novel,1,180,5,Vodafone Cash,Cancelled,3
+ORD-1392,2025-11-11,Omar Said,omar.said32@gmail.com,01120715116,Luxor,Electronics,Wireless Earbuds,1,850,10,Vodafone Cash,Delivered,2
+ORD-1536,04.30.2025,Hana Zaki,hana.zaki73@gmail.com,01591505962,Assiut,Electronics ,Phone Case,4,120,,Instapay,Returned,2
+ORD-1291,31/08/2025,Dina Nabil,dina.nabil18@gmail.com,01505466927,Mansoura,Beauty,Hair Dryer,2,800,,cod,Delivered,1
+ORD-1353,2025-01-01,Dina Said,dina.said11@gmail.com,01513285072,Alexandria,Fashion,Hoodie,1,700,0%,Vodafone Cash,Delivered,4
+ORD-1155,07/11/2025,Sara Farouk,sara.farouk46@gmail.com,01189752677,Mansoura,Books,Kids Story Book,,120 EGP,10%,Fawry,Returned,5
+ORD-1562,20/08/2025,Omar Samir,omar.samir53@gmail.com,,alexandria,beauty,Lipstick,1,200,10%,Credit Card,Delivered,3
+ORD-1102,2025-07-10,Youssef Said,youssef.said61@gmail.com,01141406029,Alexandria,Electronics,Smart Watch,5,2200,10%,Instapay,Returned,1
+ORD-1261,2025-05-31,Mostafa Zaki,mostafa.zaki92@gmail.com,01048727178,Luxor,Electronics,Bluetooth Speaker,2,700,15%,Fawry,Cancelled,3
+ORD-1193,,Ali Mahmoud,ali.mahmoud73@gmail.com,,Cairo,Electronics,Power Bank,1,450,,Cash on Delivery,Shipped,5
+ORD-1458,2025-06-09,Salma Mahmoud,salma.mahmoud7@gmail.com,01017075681,Mansoura,Beauty,Perfume,4,1200,,Instapay,Delivered,2
+ORD-1184,2025-09-08,Youssef Nabil,youssef.nabil94@gmail.com,011569392,Port Said,Beauty,Shampoo,2,150,,Credit Card,Delivered,2
+ORD-1226,2025-05-16,Omar Nabil,omar.nabil63@gmail.com,01128277288,tanta,Books,Study Guide,5,300,15%,Vodafone Cash,Delivered,5
+ORD-1118,07.02.2025,Sara Said,sara.said65@gmail.com,01515335554,Suez,books,Kids Story Book,3,120,10%,Vodafone Cash,Delivered,5
+ORD-1555,15-May-2025,Ali Zaki,ali.zaki9@gmail.com,,Cairo,Electronics,Wireless Earbuds,2,850,,Credit Card,Delivered,5
+ORD-1198,14/12/2025,Ahmed Nabil,ahmed.nabil51@gmail.com,01012669121,Suez,Electronics,Bluetooth Speaker,3,700,0%,Fawry,Delivered,5
+ORD-1409,26-Jan-2025,Mona Zaki,mona.zaki26@gmail.com,01174907280, Mansoura ,Fashion ,Jeans,1,600,,Vodafone Cash,Shipped,2
+ORD-1151,2025-06-29,mostafa nabil,mostafa.nabil30@gmail.com,01010392405,Tanta,Home & Kitchen,Blender,-5,900,,Credit Card,Cancelled,
+ORD-1391,2025-10-14,YOUSSEF SAID,,01294097626,Suez,Books,Study Guide,1,300,,visa,Shipped,5
+ORD-1262,,Rania Mahmoud,rania.mahmoud74@gmail.com,01266863341,Suez,Electronics,Smart Watch,5,2200,,Fawry,Delivered,3
+ORD-1135,06-Apr-2025,Nour Nabil,nour.nabil44@gmail.com,01165564729,Alexandria,Books,Kids Story Book,2,120,0,Instapay,Shipped,5
+ORD-1521,2025-07-28,mostafa farouk,mostafa.farouk33@gmail.com,01550254472,Aswan,Fashion,Hoodie,1,700,0%,Instapay,Delivered,5
+ORD-1253,01/06/2025,Omar Farouk,omar.farouk31@gmail.com,01552450864,Mansoura,Home & Kitchen,Coffee Maker,2,1500,0,Cash on Delivery,Delivered,4
+ORD-1309,28-May-2025,Mostafa Zaki,mostafa.zaki80@gmail.com,01125122572,Cairo,Home & Kitchen,Cookware Set,-1,1800,0%,Fawry,Returned,2
+ORD-1173,2025-07-31,Salma Nabil,salma.nabil22@gmail.com,01204102767,Tanta,Fashion,Hoodie,4,700,,Instapay,Cancelled,3
+ORD-1587,2025-07-18,Dina Zaki,dina.zaki64@gmail.com,01158566464, Mansoura ,Electronics,Wireless Earbuds,1,850,10,Cash on Delivery,Delivered,5
+ORD-1213,2025-05-26,Mostafa Zaki,mostafa.zaki73@gmail.com,010892613,Aswan,Electronics,Smart Watch,1,2200,20,Cash on Delivery,Delivered,5
+ORD-1246,,Mostafa Ibrahim,,01502316433,Alexandria,Books,Study Guide,,300,0%,Credit Card,Delivered,5
+ORD-1223,2025-01-06,Mona Mahmoud,mona.mahmoud99@gmail.com,01029084668,Mansoura,Beauty,Face Cream,1,350,0%,Fawry,Cancelled,3
+ORD-1130,,Sara Zaki,sara.zaki44@gmail.com,01026012796,Cairo,Electronics,Smart Watch,1,2200,0%,Fawry,Delivered,
+ORD-1534,2025-11-25,Mona Adel,mona.adel76@gmail.com,01000307620,Luxor,Beauty,Shampoo,1,150,0%,Cash on Delivery,Delivered,1
+ORD-1053,2025-01-12,Hana Nabil,hana.nabil28@gmail.com,01279748016,Port Said,Home & Kitchen,Coffee Maker,1,1500,,Instapay,Cancelled,5
+ORD-1402,22/01/2025,Ali Zaki,ali.zaki52@gmail.com,01166677767,Suez,Home & Kitchen,Blender,5,900,5,Fawry,Delivered,4
+ORD-1247,10.08.2025,Khaled Fathy,khaled.fathy76@gmail.com,01543027169,Assiut,Fashion,Sneakers,5,1100,0%,Instapay,Returned,4
+ORD-1324,2025-06-04,Hana Adel,hana.adel32@gmail.com,01005697413,Aswan,Fashion,Hoodie,3,700,20,Cash on Delivery,Delivered,3
+ORD-1451,2025-06-22,Youssef Zaki,youssef.zaki19@gmail.com,01286899936,Luxor,Books,Kids Story Book,1,120 EGP,0%,Fawry,Delivered,5
+ORD-1210,2025-03-08,Sara Fathy,sara.fathy37@gmail.com,01162044397,Mansoura,Beauty,Lipstick,,200,,Instapay,Delivered,5
+ORD-1002,2025-04-28,Mona Samir,mona.samir28@gmail.com,01237672423,Cairo,Home & Kitchen,Air Fryer,1,2400,20%,Fawry,Shipped,3
+ORD-1054,2025-03-07,Mona Mahmoud,mona.mahmoud47@gmail.com,01580002578,Port Said,Books,Novel,1,180,,Fawry,Returned,4
+ORD-1289,2025-07-02,Hana Farouk,hana.farouk51@gmail.com,01056818209,Mansoura,Home and Kitchen,Air Fryer,2,2400,,Credit Card,Shipped,2
+ORD-1034,21/04/2025,Dina Farouk,dina.farouk59@gmail.com,01265452711,Luxor,Electronics,Phone Case,4,,,Fawry,Returned,
+ORD-1000,2025-05-21,Mostafa Ibrahim,mostafa.ibrahim70@gmail.com,01013389083,Alex,Electronics,Wireless Earbuds,2,850,0%,Fawry,Delivered,3
+ORD-1269,2025-11-19,Ali Farouk,ali.farouk73@gmail.com,01162566093,Mansoura,Fashion,T-Shirt,2,12500,15%,Credit Card,Delivered,5
+ORD-1143,2025-01-05,Rania Nabil,rania.nabil20@gmail.com,01171950052,Luxor,Beauty,Face Cream,1,350,10%,Cash on Delivery,Delivered,5
+ORD-1488,2025-03-29,Ahmed Said,ahmed.said63@gmail.com,01113486298,Giza,Beauty,Shampoo,1,150,,Fawry,Delivered,4
+ORD-1510,08-May-2025,Ahmed Fathy,ahmed.fathy52@gmail.com,01556491579,Aswan,Home & Kitchen,Air Fryer,1,2400,,cod,Returned,2
+ORD-1578,2025-04-13,Mostafa Fathy,mostafa.fathy2@gmail.com,01591330303, Luxor ,Fashion,Jeans,1,600,10,Vodafone Cash,Returned,5
+ORD-1310,26-Feb-2025,Ahmed Fathy,ahmed.fathy38@gmail.com,01121145775,Suez,Fashion,Hoodie,,700,20,Cash on Delivery,Delivered,5
+ORD-1549,13-Dec-2025,Sara Hassan,sara.hassan70@gmail.com,01230211667,Suez,Electronics,Bluetooth Speaker,1,700,0%,Instapay,Returned,5
+ORD-1347,23/07/2025,Ali Adel,ali.adel8@gmail.com,01597727810,Cairo,Home and Kitchen,Coffee Maker,1,1500,,Credit Card,Cancelled,2
+ORD-1067,2025-08-24,Rania Mahmoud,rania.mahmoud93@gmail.com,01080100623,Port Said,Beauty,Lipstick,1,200,15%,visa,Shipped,5
+ORD-1243,2025-08-19,Omar Mahmoud,omar.mahmoud41gmail.com,01534151488,Tanta,Home & Kitchen,Coffee Maker,5,1500,,Credit Card,Cancelled,5
+ORD-1076,2025-04-16,Ali Ibrahim,ali.ibrahim69@gmail.com,01514785969,Mansoura,Electronics,Smart Watch,2,2200,20%,Credit Card,Shipped,2
+ORD-1462,03/09/2025,dina said,dina.said31@gmail.com,01114584148,Port Said,Home & Kitchen,Blender,2,900 EGP,,Instapay,Delivered,4
+ORD-1531,2025-08-19,Salma Mahmoud,salma.mahmoud77@gmail.com,01286999698,Aswan,Books,Self-Help Book,1,220,0%,cod,Returned,3
+ORD-1137,2025-05-27,Mostafa Said,mostafa.said44@gmail.com,01511253554,Alexandria,Beauty,Shampoo,5,150,15%,Vodafone Cash,Cancelled,
+ORD-1372,2025-05-24,Mohamed Hassan,mohamed.hassan36@gmail.com,01217215622, Cairo ,Beauty,Face Cream,4,350,0%,Vodafone Cash,Returned,
+ORD-1052,10/06/2025,Tarek Mahmoud,tarek.mahmoud17@gmail.com,01053714732,Mansoura,Books,Self-Help Book,3,220,15,Fawry,Delivered,5
+ORD-1162,12-Nov-2025,Mostafa Farouk,mostafa.farouk44@gmail.com,01502727857,assiut,Beauty,Shampoo,1,150,20%,Cash on Delivery,Delivered,10
+ORD-1082,09/03/2025,salma nabil,salma.nabil90@gmail.com,01527136111,Suez,Beauty,Perfume,2,1200,10,Credit Card,Cancelled,3
+ORD-1118,07.02.2025,Sara Said,sara.said65@gmail.com,01515335554,Suez,books,Kids Story Book,3,120,10%,Vodafone Cash,Delivered,5
+ORD-1464,2025-02-22,Omar Hassan,omar.hassan53@gmail.com,,Mansoura,Electronics,Wireless Earbuds,1,850 EGP,0,Instapay,Cancelled,5
+ORD-1159,21/08/2025,Mohamed Fathy,mohamed.fathy32@gmail.com,01102205020,Suez,Books,Study Guide,4,300,,Fawry,Cancelled,4
+ORD-1454,2025-02-28,Mohamed Zaki,mohamed.zaki69@gmail.com,01215152638, Port Said ,Home & Kitchen,Blender,5,900,0%,Vodafone Cash,Delivered,3
+ORD-1008,10/12/2025,mona ibrahim,mona.ibrahim80@gmail.com,01083842513,Giza,Beauty,Face Cream,2,350,5%,Cash on Delivery,Cancelled,1
+ORD-1019,2025-10-12,Youssef Nabil,youssef.nabil3@gmail.com,01149578856, Alexandria ,Beauty,Lipstick,2,200,,Instapay,Returned,5
+ORD-1337,05/09/2025,omar farouk,omar.farouk35@gmail.com,01508545667,Alexandria,beauty,Face Cream,5,EGP 350,,Instapay,Shipped,5
+ORD-1395,2025-04-07,Mona Hassan,mona.hassan62@gmail.com,01081589988,aswan,Fashion,Hoodie,4,700,,Fawry,Delivered,5
+ORD-1475,05-Mar-2025,Sara Farouk,sara.farouk81@gmail.com,01165306011,Port Said,Books,Study Guide,1,300,10%,Credit Card,Returned,
+ORD-1505,2025-01-09,Sara Samir,sara.samir74@gmail.com,01071523910, Port Said ,Electronics,Smart Watch,2,2200,0%,Cash on Delivery,Shipped,2
+ORD-1514,2025-10-16,Ahmed Mahmoud,,01104998094,Suez,Books,Novel,2,180,10%,Fawry,Shipped,4
+ORD-1232,2025-08-10,Hana Mahmoud,hana.mahmoud44@gmail.com,,Aswan,Books,Kids Story Book,,120,,Cash on Delivery,Shipped,1
+ORD-1065,2025-04-15,Mohamed Nabil,mohamed.nabil12@gmail.com,01046990139,Aswan,fashion,Sneakers,3,1100,,Credit Card,Delivered,4
+ORD-1206,05.08.2025,Mohamed Said,mohamed.said36@gmail.com,01078515867,Cairo,Beauty,Face Cream,2,350,0%,Credit Card,Delivered,1
+ORD-1244,2025-10-06,Rania Adel,rania.adel45@gmail.com,01590782633,Mansoura,Books,Self-Help Book,2,220,0%,Fawry,Delivered,5
+ORD-1259,2025-02-02,Khaled Farouk,khaled.farouk87gmail.com,01209013806,Assiut,Electronics,Power Bank,3,450,0%,Fawry,Shipped,5
+ORD-1133,2025-12-25,Nour Ibrahim,nour.ibrahim96@gmail.com,01175539423,Giza,Books,Novel,2,180,0%,Instapay,Delivered,5
+ORD-1356,2025-12-12,Ahmed Mahmoud,ahmed.mahmoud91@gmail.com,01560740177,luxor,Books,Study Guide,1,300,,cod,Delivered,
+ORD-1580,05-Dec-2025,Rania Ibrahim,rania.ibrahim61@gmail.com,01246199240, Giza ,Beauty,Hair Dryer,5,800,15,Instapay,Returned,3
+ORD-1063,,Nour Farouk,nour.farouk93gmail.com,01590331190,Mansoura,Fashion,Jeans,3,600,0%,Instapay,Returned,1
+ORD-1572,12-Mar-2025,mona farouk,mona.farouk48@gmail.com,01155128276,Suez,Books,Kids Story Book,4,120,0%,Fawry,Delivered,
+ORD-1476,28/10/2025,  Rania Samir  ,rania.samir17@gmail.com,01036577449,ASSIUT,Electronics,Wireless Earbuds,-1,850,0,Cash on Delivery,Returned,4
+ORD-1001,2025-11-06,Ahmed Nabil,ahmed.nabil49@gmail.com,01293103413, Mansoura ,Home & Kitchen,Bed Sheet Set,2,650,20,Instapay,Delivered,2
+ORD-1104,02.12.2025,Nour Samir,,01153875842,Gizah,Fashion,T-Shirt,5,250,0,Vodafone Cash,Delivered,3
+ORD-1432,24-May-2025,Rania Mahmoud,rania.mahmoud69@gmail.com,01587698999,Suez,Home and Kitchen,Coffee Maker,5,1500,15,Vodafone Cash,Delivered,4
+ORD-1535,2025-07-09,Mohamed Ibrahim,mohamed.ibrahim29gmail.com,01585169949,Suez,Electronics,Bluetooth Speaker,2,700 EGP,20,Instapay,Delivered,4
+ORD-1196,03/02/2025,Ahmed Ibrahim,ahmed.ibrahim78@gmail.com,01150124955, Tanta ,Home & Kitchen,Air Fryer,2,2400,,cod,Delivered,1
+ORD-1288,14/07/2025,Rania Mahmoud,rania.mahmoud25@gmail.com,01295034281,Cairo,home & kitchen,Coffee Maker,1,1500,0%,visa,Delivered,4
+ORD-1545,02/07/2025,Mostafa Samir,mostafa.samir90@gmail.com,01053259479,Assiut,Home & Kitchen,Cookware Set,1,1800 EGP,0%,Cash on Delivery,Delivered,3
+ORD-1528,16/05/2025,Mostafa Ibrahim,mostafa.ibrahim89@gmail.com,01254006445,Aswan,Fashion,Sneakers,1,1100,0%,Fawry,Cancelled,4
+ORD-1442,10-May-2025,Youssef Nabil,youssef.nabil27@gmail.com,01032145057,aswan,Fashion,Hoodie,5,700,5,Instapay,Delivered,1
+ORD-1583,27/11/2025,Sara Farouk,sara.farouk1@gmail.com,01144470488,Luxor,Home & Kitchen,Cookware Set,-4,1800,,Instapay,Returned,10
+ORD-1426,2025-12-24,Omar Mahmoud,omar.mahmoud55@gmail.com,01070755047,Aswan,Beauty,Perfume,2,1200,0,Cash on Delivery,Delivered,5
+ORD-1116,2025-03-16,Ahmed Farouk,ahmed.farouk21@gmail.com,01104380571,Luxor,Electronics,Bluetooth Speaker,1,700,,Instapay,Delivered,4
+ORD-1279,2025-12-17,Youssef Zaki,youssef.zaki50@gmail.com,01102939087,Cairo,Beauty ,Lipstick,1,200,0%,Credit Card,Delivered,4
+ORD-1248,2025-05-08,Ali Samir,ali.samir85@gmail.com,01503248413,Mansoura,Fashion,Hoodie,1,700,10,  fawry,Delivered,5
+ORD-1241,2025-12-31,Mostafa Said,mostafa.said25@gmail.com,01296309938,Aswan,Books,Study Guide,1,300,0%,Fawry,Returned,5
+ORD-1516,2025-02-24,Ahmed Said,,01218135998,Suez,Books,Self-Help Book,1,220,,Cash on Delivery,Shipped,1
+ORD-1328,12-Jun-2025,ALI FAROUK,ali.farouk92@gmail.com,01058093511,alexandria,Beauty,Shampoo,1,EGP 150,,Vodafone Cash,Delivered,2
+ORD-1559,04-Jul-2025,Mona Fathy,mona.fathy35@gmail.com,015163421,Alexandria,Home & Kitchen,Blender,-2,900,,Vodafone Cash,Shipped,4
+ORD-1571,06/10/2025,Omar Adel,omar.adel76@gmail.com,, Suez ,home & kitchen,Bed Sheet Set,4,650,5,Cash on Delivery,Cancelled,5
+ORD-1351,10/07/2025,Khaled Hassan,khaled.hassan14@gmail.com,01026755125,Luxor,Books,Kids Story Book,-4,120,15%,Vodafone Cash,Shipped,5
+ORD-1502,15/08/2025,Salma Fathy,salma.fathy4@gmail.com,01162165914,Tanta,Fashion,Jeans,2,600,10%,Fawry,Cancelled,
+ORD-1473,08-Jun-2025,Youssef Hassan,youssef.hassan38@gmail.com,01155402635,Tanta,Fashion,T-Shirt,2,250,0%,Cash on Delivery,Returned,5
+ORD-1378,2025-11-13,Mostafa Samir,mostafa.samir67@gmail.com,01151207346,luxor,Home & Kitchen,Bed Sheet Set,4,650,20,Instapay,Delivered,1
+ORD-1059,2025-06-19,Youssef Adel,youssef.adel2@gmail.com,01129668516,suez,Fashion,T-Shirt,1,250,,Credit Card,Delivered,4
+ORD-1177,2025-09-02,Tarek Ibrahim,tarek.ibrahim1@gmail.com,01519855460,Cairo,Books,Study Guide,4,,,Fawry,Delivered,4
+ORD-1182,2025-11-27,Sara Samir,sara.samir79@gmail.com,01010822078,MANSOURA,Electronics,Wireless Earbuds,3,850,0%,Fawry,Delivered,5
+ORD-1095,2025-09-12,Ali Ibrahim,ali.ibrahim41@gmail.com,01057043315,LUXOR,Books,Novel,1,180 EGP,,Credit Card,Delivered,5
+ORD-1249,10/04/2025,  Ahmed Adel  ,ahmed.adel18@gmail.com,01571183727,alexandria,Home & Kitchen ,Coffee Maker,-4,1500,0%,Credit Card,Delivered,4
+ORD-1122,2025-12-10,Rania Zaki,rania.zaki71@gmail.com,01213975523,Assiut,Electronics,Smart Watch,1,2200,20%,COD,Returned,3
+ORD-1544,2025-12-08,Mohamed Ibrahim,mohamed.ibrahim60@gmail.com,01090254760,Alexandria,Home & Kitchen,Air Fryer,1,2400,0%,Credit Card,Delivered,4
+ORD-1197,2025-07-07,Salma Ibrahim,salma.ibrahim46@gmail.com,01161517182,Aswan,Books,Study Guide,1,300,5,Fawry,Delivered,5
+ORD-1171,27/09/2025,Hana Ibrahim,hana.ibrahim79@gmail.com,01089490580,Suez,Electronics,Smart Watch,2,2200,,Vodafone Cash,Delivered,4
+ORD-1044,2025-01-20,Youssef Said,youssef.said61gmail.com,01004328986,port said,Fashion,Jeans,2,600,,Credit Card,Delivered,2
+ORD-1126,2025-04-19,Mostafa Mahmoud,mostafa.mahmoud16@gmail.com,,Alexandria,books,Kids Story Book,1,120 EGP,,Vodafone Cash,Delivered,3
+ORD-1230,27/01/2025,Rania Fathy,rania.fathy64@gmail.com,,Alexandria,Beauty,Perfume,,1200,0%,Instapay,Delivered,2
+ORD-1149,10/02/2025,Mona Mahmoud,mona.mahmoud56@gmail.com,01190604805,Gizah,Books,Study Guide,1,300,20,Credit Card,Delivered,5
+ORD-1187,2025-07-08,DINA NABIL,dina.nabil51@gmail.com,01012412723,mansoura,Beauty,Shampoo,1,150,0%,Instapay,Cancelled,5
+ORD-1046,2025-12-23,MOSTAFA SAID,,011030548,Luxor,Fashion,Hoodie,5,700,15,Credit Card,Delivered,4
+ORD-1220,2025-05-31,Tarek Mahmoud,tarek.mahmoud21@gmail.com,01072232971,port said,Beauty,Face Cream,4,350,5%,Cash on Delivery,Shipped,4
+ORD-1164,2025-02-20,Ali Hassan,ali.hassan92@gmail.com,01209157018,Aswan,Home & Kitchen,Blender,1,900 EGP,0%,Cash on Delivery,Shipped,4
+ORD-1278,08/02/2025,Ali Nabil,ali.nabil26@gmail.com,01136848557,Alexandria,Beauty,Perfume,3,1200,0%,Credit Card,Cancelled,3
+ORD-1170,2025-03-11,Salma Samir,salma.samir90@gmail.com,01178687653,Cairo,Beauty,Lipstick,1,200,0%,Fawry,Cancelled,
+ORD-1003,15-Jul-2025,Nour Zaki,nour.zaki2@gmail.com,01251462704,Port Said,Electronics,Bluetooth Speaker,5,700,,Instapay,Delivered,4
+ORD-1563,2025-11-06,Khaled Ibrahim,khaled.ibrahim28@gmail.com,01072031369,Assiut,Beauty,Perfume,2,1200,,Credit Card,Delivered,5
+ORD-1443,16/03/2025,Ahmed Zaki,ahmed.zaki67@gmail.com,01297595450,Giza,Electronics,Wireless Earbuds,2,850,0,Fawry,Cancelled,
+ORD-1180,30/03/2025,Mohamed Adel,mohamed.adel54@gmail.com,011739021,Tanta,Electronics,Phone Case,-3,120,0%,Credit Card,Delivered,2
+ORD-1398,2025-11-04,ali samir,ali.samir99@gmail.com,01111127128,Giza,Beauty,Hair Dryer,1,800,15%,Instapay,Returned,4
+ORD-1388,2025-05-16,Mona Nabil,mona.nabil97@gmail.com,01013948848,Assiut,Beauty,Face Cream,5,350,0,Vodafone Cash,Shipped,5
+ORD-1423,2025-03-25,Dina Mahmoud,dina.mahmoud70@gmail.com,01262965754,Assiut,Beauty,Shampoo,3,150,15,Credit Card,Delivered,4
+ORD-1260,2025-06-19,Youssef Samir,,01084357978,Aswan,Electronics,Power Bank,one,450,0%,Fawry,Delivered,5
+ORD-1400,2025-05-30,Mostafa Farouk,mostafa.farouk93@gmail.com,01039848228,Giza,Beauty,Face Cream,1,350,0%,Fawry,Returned,5
+ORD-1401,2025-04-25,hana ibrahim,hana.ibrahim61@gmail.com,01296737945,Luxor,Books,Novel,1,180,10%,Cash on Delivery,Delivered,4
+ORD-1354,21/07/2025,youssef fathy,youssef.fathy78@gmail.com,01258099613,aswan,Beauty,Shampoo,1,150,0%,Credit Card,Delivered,4
+ORD-1450,01.17.2025,Mostafa Nabil,mostafa.nabil51@gmail.com,01525659202,Alexandria,Electronics,Wireless Earbuds,2,850,5%,Vodafone Cash,Returned,5
+ORD-1071,2025-07-04,Mostafa Ibrahim,mostafa.ibrahim58@gmail.com,010015819, Luxor ,Home & Kitchen,Coffee Maker,2,1500,0,Cash on Delivery,Delivered,4
+ORD-1506,2025-02-12,  Khaled Nabil  ,khaled.nabil15@gmail.com,01121321767,Giza,Beauty,Lipstick,2,200,15%,Vodafone Cash,Cancelled,2
+ORD-1194,18/02/2025,Mona Mahmoud,mona.mahmoud88@gmail.com,01218952028,Port Said,Fashion,Jeans,1,600,,Cash on Delivery,Delivered,4
+ORD-1305,2025-12-19,  Dina Hassan  ,dina.hassan39@gmail.com,01542297125,Aswan,Books ,Novel,1,180,,Cash on Delivery,Delivered,
+ORD-1411,2025-09-13,Youssef Mahmoud,youssef.mahmoud96@gmail.com,01056775677, Alexandria ,Beauty,Hair Dryer,2,800,20%,Cash on Delivery,Delivered,3
+ORD-1319,2025-02-01,Ahmed Ibrahim,ahmed.ibrahim48@gmail.com,01151762983,Gizah,Beauty,Perfume,2,1200,0%,Vodafone Cash,Returned,4
+ORD-1175,2025-01-30,Salma Ibrahim,salma.ibrahim16@gmail.com,01592124471,Cairo,Books,Novel,2,180,10,Vodafone Cash,Returned,3
+ORD-1035,2025-11-04,Mohamed Fathy,mohamed.fathy20@gmail.com,01058514936,Tanta,Electronics,Power Bank,2,450,0%,Instapay,Cancelled,4
+ORD-1589,03/01/2025,Ali Said,ali.said25@gmail.com,01005052438,suez,Electronics,Wireless Earbuds,3,850 EGP,,Credit Card,Returned,3
+ORD-1413,08/08/2025,Mostafa Zaki,mostafa.zaki93@gmail.com,01159710756,Suez,Home & Kitchen,Cookware Set,1,1800,,Credit Card,Delivered,5
+ORD-1427,2025-07-14,khaled nabil,khaled.nabil40@gmail.com,01539610290,Port Said,Electronics,Bluetooth Speaker,3,700,0%,Credit Card,Delivered,1
+ORD-1108,2025-01-25,tarek hassan,tarek.hassan15@gmail.com,01272304618, Suez ,Electronics ,Phone Case,1,120,15,Credit Card,Delivered,2
+ORD-1471,2025-03-18,Sara Mahmoud,sara.mahmoud7@gmail.com,01508070633,Giza,Fashion ,Hoodie,two,700,10,Cash on Delivery,Shipped,1
+ORD-1577,19/10/2025,Rania Fathy,rania.fathy20@gmail.com,01574174304,Tanta,home & kitchen,Blender,2,900,5,Vodafone Cash,Cancelled,3
+ORD-1598,2025-09-02,Dina Samir,dina.samir24@gmail.com,01053347047,Mansoura,Books,Study Guide,1,300,0,Credit Card,Delivered,5
+ORD-1318,,Mohamed Nabil,mohamed.nabil61@gmail.com,012259959,MANSOURA,Fashion,Sneakers,2,1100,5%,Fawry,Returned,5
+ORD-1145,15/06/2025,  Mona Ibrahim  ,,01120317310,Giza,Books,Kids Story Book,4,120,,Instapay,Cancelled,6
+ORD-1373,20-Apr-2025,Youssef Farouk,youssef.farouk43@gmail.com,01249021666,Assiut,Home & Kitchen,Coffee Maker,1,1500,,Cash on Delivery,Cancelled,1
+ORD-1474,2025-07-08,Ali Zaki,ali.zaki36@gmail.com,01590504043,Alexandria,Fashion,T-Shirt,2,250,10%,Instapay,Delivered,2
+ORD-1056,2025-02-01,Sara Zaki,sara.zaki85@gmail.com,01178585497,Aswan,Books,Study Guide,1,300,,Cash on Delivery,Shipped,4
+ORD-1551,2025-02-04,Rania Ibrahim,rania.ibrahim63@gmail.com,01061186385,Port Said,Books,Self-Help Book,3,220,,visa,Delivered,3
+ORD-1273,04.22.2025,Hana Hassan,hana.hassan80@gmail.com,01097545105, Cairo ,Books,Study Guide,2,300,,Fawry,Delivered,3
+ORD-1511,2025-01-20,Rania Samir,rania.samir13@gmail.com,01072680808,Mansoura,Books ,Novel,2,180,0%,Fawry,Cancelled,5
+ORD-1271,2025-08-03,Youssef Mahmoud,youssef.mahmoud65@gmail.com,01141465111,Port Said,Fashion,Handbag,5,950,0,Instapay,Cancelled,1
+ORD-1030,2025-10-13,rania samir,rania.samir69@gmail.com,01296513709,Cairo,Fashion,Hoodie,3,700,0,Credit Card,Shipped,4
+ORD-1331,24-Jun-2025,Mohamed Samir,mohamed.samir19@gmail.com,01127021648,Luxor,Home & Kitchen,Bed Sheet Set,3,32500,0,Credit Card,Cancelled,2
+ORD-1021,2025-08-02,Hana Samir,hana.samir57@gmail.com,01549909133,Tanta,Electronics,Phone Case,2,120,20,Credit Card,Delivered,5
+ORD-1218,23-Dec-2025,Ahmed Farouk,ahmed.farouk19@gmail.com,01114727601,luxor,Electronics,Wireless Earbuds,2,850,20%,Fawry,Delivered,4
+ORD-1124,2025-07-20,Khaled Adel,khaled.adel65@gmail.com,01039282722,mansoura,fashion,Sneakers,2,1100,20%,Vodafone Cash,Delivered,5
+ORD-1340,,Sara Ibrahim,sara.ibrahim84@gmail.com,01513684748,Luxor,Books,Novel,2,180,5,Instapay,Delivered,5
+ORD-1501,03-Apr-2025,Youssef Mahmoud,youssef.mahmoud47@gmail.com,01162905291,Aswan,Beauty,Face Cream,3,350,,Cash on Delivery,Delivered,5
+ORD-1275,,  Mohamed Hassan  ,mohamed.hassan45@gmail.com,01105690674,Mansoura,Beauty,Shampoo,1,150,0,Cash on Delivery,Cancelled,2
+ORD-1068,2025-09-15,  Dina Said  ,dina.said13@gmail.com,01254615679,Port Said,Home & Kitchen,Air Fryer,4,2400,,COD,Delivered,1
+ORD-1157,03.27.2025,Khaled Hassan,khaled.hassan19@gmail.com,010812982,Alexandria,Home and Kitchen,Coffee Maker,4,1500,0%,Vodafone Cash,Delivered,5
+ORD-1242,13-Sep-2025,Mona Mahmoud,mona.mahmoud62@gmail.com,01296903337,Tanta,Books,Kids Story Book,5,120,,,Shipped,
+ORD-1446,2025-12-24,Ali Samir,ali.samir43@gmail.com,015150666,Mansoura,Fashion,T-Shirt,3,250,,Vodafone Cash,Delivered,5
+ORD-1344,21/05/2025,Dina Samir,dina.samir40@gmail.com,01288319213,Suez,Electronics,Smart Watch,2,110000,20,Cash on Delivery,Returned,4
+ORD-1272,08-Jan-2025,Ali Hassan,ali.hassan90@gmail.com,01097283215,Giza,Electronics ,Bluetooth Speaker,2,700,20,Credit Card,Delivered,4
+ORD-1595,24/07/2025,Ahmed Samir,ahmed.samir71@gmail.com,01148458130,Aswan,Electronics,Smart Watch,1,2200,,Instapay,Delivered,
+ORD-1380,2025-07-26,Mohamed Farouk,mohamed.farouk24@gmail.com,01598894256,Cairo,Electronics,Wireless Earbuds,2,850,10%,Vodafone Cash,Delivered,4
+ORD-1424,2025-11-17,Mona Zaki,mona.zaki96@gmail.com,01136161880,Assiut,Home & Kitchen,Cookware Set,1,1800,10,Fawry,Delivered,5
+ORD-1509,2025-01-14,Dina Hassan,dina.hassan47@gmail.com,01540299071,Alexandria,Electronics,Smart Watch,1,2200 EGP,,Cash on Delivery,Delivered,2
+ORD-1123,2025-05-22,Salma Mahmoud,salma.mahmoud60@gmail.com,01581291428,Cairo,Fashion,Hoodie,3,700,0%,Fawry,Cancelled,5
+ORD-1294,12.23.2025,Dina Fathy,dina.fathy2@gmail.com,01119925502,Alexandria,Books,Self-Help Book,4,220,0%,Cash on Delivery,Delivered,1
+ORD-1335,28/12/2025,Omar Ibrahim,omar.ibrahim67@gmail.com,01003296334,Cairo,Books,Novel,3,180,,Credit Card,Delivered,
+ORD-1062,,Ahmed Adel,ahmed.adel99@gmail.com,01556766182,Aswan,Electronics,Phone Case,1,120,,Fawry,Returned,1
+ORD-1350,2025-07-06,Salma Zaki,salma.zaki81@gmail.com,01528936543,Giza,Home & Kitchen,Cookware Set,3,1800,,Credit Card,Delivered,4
+ORD-1202,,Omar Fathy,omar.fathy74@gmail.com,01157852945,Luxor,Electronics,Bluetooth Speaker,1,700,0%,Instapay,Delivered,4
+ORD-1460,2025-03-03,Ali Hassan,ali.hassan32@gmail.com,015234190,Port Said,Fashion,Handbag,2,47500,0%,Credit Card,Delivered,5
+ORD-1099,10/02/2025,Tarek Said,tarek.said34@gmail.com,01016868548,Giza,Electronics,Bluetooth Speaker,4,700,0%,Vodafone Cash,Returned,3
+ORD-1163,03.26.2025,Khaled Ibrahim,khaled.ibrahim97@gmail.com,01046173574, Alexandria ,Beauty,Shampoo,4,150,0%,Instapay,Delivered,1
+ORD-1342,12.10.2025,Omar Ibrahim,,01023710672,Tanta,Beauty,Shampoo,two,150,0%,Credit Card,Delivered,4
+ORD-1006,25-Feb-2025,Sara Zaki,sara.zaki55@gmail.com,01078108013,Tanta,Beauty,Hair Dryer,2,800,0%,Instapay,Cancelled,4
+ORD-1237,27-Jan-2025,  Omar Samir  ,omar.samir97@gmail.com,01076769915,SUEZ,electronics,Phone Case,2,120 EGP,,Fawry,Delivered,2
+ORD-1010,18-Apr-2025,Mohamed Mahmoud,mohamed.mahmoud53@gmail.com,01122602563,Mansora,Electronics,Power Bank,2,22500,,Vodafone Cash,Delivered,5
+ORD-1394,28-Dec-2025,mostafa nabil,mostafa.nabil5@gmail.com,01044152982,Giza,Fashion,Hoodie,1,700,10%,Vodafone Cash,Delivered,
+ORD-1258,02.19.2025,Ali Samir,ali.samir84@gmail.com,01152237281,Giza,Beauty,Perfume,1,1200,20%,Cash on Delivery,Delivered,5
+ORD-1160,19/01/2025,Nour Mahmoud,nour.mahmoud49@gmail.com,01047214586,Tanta,Books,Kids Story Book,1,120,20,Instapay,Shipped,5
+ORD-1553,26-Feb-2025,Mona Fathy,mona.fathy26@gmail.com,01020304232,Alexandria,Fashion,Handbag,1,950,5,Cash on Delivery,Delivered,4
+ORD-1321,2025-10-22,Hana Fathy,hana.fathy52@gmail.com,01097400564,Suez,Electronics,Phone Case,2,EGP 120,,Cash on Delivery,Delivered,1
+ORD-1045,11/11/2025,Khaled Samir,khaled.samir86@gmail.com,,Suez,Beauty,Perfume,3,1200,0%,Vodafone Cash,Returned,4
+ORD-1191,2025-07-23,Tarek Samir,,01254781376,Port Said,Electronics,Power Bank,1,450,15%,Instapay,Returned,2
+ORD-1113,2025-10-14,Salma Mahmoud,salma.mahmoud15@gmail.com,01055488510,Aswan,Beauty,Hair Dryer,5,800,15%,Cash on Delivery,Returned,2
+ORD-1106,20/08/2025,Rania Said,rania.said21@gmail.com,,Mansora,Electronics,Wireless Earbuds,2,850,0%,Cash on Delivery,Delivered,
+ORD-1543,2025-06-05,Rania Farouk,rania.farouk81@gmail.com,01180550774,Cairo,Fashion,Handbag,1,950,0,Fawry,Cancelled,3
+ORD-1216,2025-12-17,Sara Zaki,,01008186617,luxor,Fashion ,Jeans,2,600,20,Vodafone Cash,Delivered,5
+ORD-1412,05.19.2025,Ahmed Nabil,ahmed.nabil39@gmail.com,01233797662,Mansoura,Beauty,Face Cream,3,350,0,Vodafone Cash,Cancelled,3
+ORD-1286,2025-12-23,Ali Hassan,ali.hassan55@gmail.com,010792025,Luxor,Fashion,T-Shirt,1,250,5,Cash on Delivery,Delivered,
+ORD-1075,2025-08-22,Youssef Mahmoud,youssef.mahmoud57@gmail.com,01040105123,Cairo,Home & Kitchen,Bed Sheet Set,2,650,10%,Fawry,Delivered,3
+ORD-1161,2025-11-11,Ali Nabil,ali.nabil24@gmail.com,01230107139,Port Said,Home & Kitchen,Blender,two,900,10%,Vodafone Cash,Delivered,4
+ORD-1315,29/01/2025,Salma Ibrahim,salma.ibrahim13@gmail.com,01201980382,MANSOURA,Electronics,Wireless Earbuds,2,850,20%,Cash on Delivery,Shipped,1
+ORD-1024,2025-09-13,Ahmed Farouk,ahmed.farouk17@gmail.com,01510932480,Tanta,Home & Kitchen,Cookware Set,5,1800,20,Credit Card,Delivered,5
+ORD-1449,2025-04-18,mostafa said,mostafa.said8@gmail.com,01072214559,Aswan,Home & Kitchen,Bed Sheet Set,2,650,5,Credit Card,Delivered,4
+ORD-1513,2025-08-14,Omar Samir,omar.samir20@gmail.com,01127000466,tanta,beauty,Face Cream,2,350,,Instapay,Delivered,5
+ORD-1597,09.29.2025,omar hassan,omar.hassan81@gmail.com,010034444, Luxor ,Electronics,Wireless Earbuds,5,850,0%,Vodafone Cash,Shipped,5
+ORD-1529,2025-08-19,Omar Farouk,omar.farouk38@gmail.com,01172038862,Mansoura,Books,Novel,-5,180,20,Credit Card,Delivered,2
+ORD-1591,20-Mar-2025,Hana Zaki,hana.zaki29@gmail.com,010875067,Tanta,Fashion,Handbag,1,950,15%,Fawry,Shipped,
+ORD-1322,2025-11-03,Youssef Said,youssef.said6@gmail.com,01156743000,Alexandria,Electronics,Bluetooth Speaker,1,700,10,Cash on Delivery,Delivered,1
+ORD-1293,2025-07-05,Sara Hassan,sara.hassan3@gmail.com,01242121461, Tanta ,Beauty,Perfume,4,1200,5,Fawry,Delivered,2
+ORD-1368,2025-09-02,Mohamed Nabil,mohamed.nabil70@gmail.com,01290961739,Port Said,Electronics,Smart Watch,-1,2200,5,Vodafone Cash,Delivered,4
+ORD-1336,2025-11-11,Khaled Farouk,khaled.farouk62@gmail.com,01234776958,Alexandria,Beauty,Hair Dryer,4,800,15,Vodafone Cash,Cancelled,5
+ORD-1316,2025-04-15,Ahmed Zaki,ahmed.zaki8@gmail.com,01523849791,Tanta,Electronics,Smart Watch,1,2200,,Vodafone Cash,Delivered,
+ORD-1377,2025-02-27,Ahmed Samir,ahmed.samir52@gmail.com,, Alexandria ,Home & Kitchen,Cookware Set,5,1800,0%,Credit Card,Returned,3
+ORD-1011,2025-06-29,Tarek Zaki,tarek.zaki4@gmail.com,01194019655,Mansoura,Electronics,Power Bank,4,450,15%,Vodafone Cash,Shipped,
+ORD-1005,2025-01-11,SARA HASSAN,,01005183473,Luxor,Electronics,Power Bank,2,450,,cod,Delivered,2
+ORD-1410,24/11/2025,Omar Adel,omar.adel95gmail.com,01242101750,Giza,Beauty,Shampoo,two,EGP 150,0%,Vodafone Cash,Cancelled,5
+ORD-1172,28-Mar-2025,nour fathy,nour.fathy63@gmail.com,01242944401,Cairo,Beauty,Shampoo,1,150,15%,Instapay,Returned,4
+ORD-1140,2025-07-11,Dina Zaki,dina.zaki32@gmail.com,01563416389,Aswan,Electronics,Phone Case,2,120,5,Fawry,Delivered,3
+ORD-1040,2025-06-14,Mostafa Hassan,mostafa.hassan44@gmail.com,01103778892,Luxor,Books,Self-Help Book,5,220,,Instapay,Returned,5
+ORD-1567,2025-04-28,Mohamed Zaki,mohamed.zaki2@gmail.com,01526084639,Alexandria,beauty,Hair Dryer,2,800,,Cash on Delivery,Delivered,5
+ORD-1468,2025-09-23,Dina Farouk,dina.farouk31@gmail.com,01038815881,Alexandria,Fashion,T-Shirt,1,250,10%,Instapay,Delivered,4
+ORD-1312,13-Sep-2025,Salma Said,salma.said38@gmail.com,01274140703,Port Said,electronics,Wireless Earbuds,1,EGP 850,,Cash on Delivery,Cancelled,4
+ORD-1561,11.09.2025,MOSTAFA IBRAHIM,mostafa.ibrahim94@gmail.com,01252354268,Cairo,Books,Novel,3,180,0,Credit Card,Delivered,3
+ORD-1295,2025-12-23,Omar Farouk,omar.farouk25@gmail.com,01055044817, Assiut ,Fashion,Hoodie,1,700,,Fawry,Delivered,2
+ORD-1428,19/06/2025,Salma Said,salma.said10@gmail.com,01062604235,Suez,Home & Kitchen ,Cookware Set,4,1800,0,Fawry,Delivered,3
+ORD-1058,,Nour Mahmoud,nour.mahmoud8@gmail.com,01180262067,Port Said,Beauty,Lipstick,2,200,20%,Fawry,Delivered,5
+ORD-1274,,  Hana Adel  ,hana.adel57@gmail.com,,Giza,Home & Kitchen,Bed Sheet Set,4,650,0%,Credit Card,Delivered,5
+ORD-1593,05/11/2025,Omar Hassan,omar.hassan95@gmail.com,01074729669,Tanta,home & kitchen,Blender,2,900,,Instapay,Delivered,5
+ORD-1526,,Salma Nabil,salma.nabil18@gmail.com,01501124115,CAIRO,Fashion,Hoodie,5,700,,Fawry,Delivered,1
+ORD-1174,30/09/2025,Omar Fathy,omar.fathy35@gmail.com,01049673938,Assiut,electronics,Wireless Earbuds,3,850,20,Cash on Delivery,Delivered,2
+ORD-1257,2025-11-26,Ali Fathy,ali.fathy11@gmail.com,01526448869,Mansoura,Electronics,Wireless Earbuds,4,850,5,Cash on Delivery,Delivered,5
+ORD-1422,16/01/2025,Omar Nabil,omar.nabil2@gmail.com,01044734043,Cairo,Beauty,Lipstick,1,200 EGP,5%,Fawry,Returned,5
+ORD-1107,27/03/2025,Ahmed Adel,ahmed.adel59@gmail.com,,Cairo,Books,Kids Story Book,1,120,,Instapay,Shipped,2
+ORD-1015,2025-10-27,Dina Fathy,dina.fathy1@gmail.com,015688937,Luxor,Beauty,Lipstick,1,200,,  fawry,Delivered,3
+ORD-1326,25-Feb-2025,Dina Adel,dina.adel69@gmail.com,01226732044,suez,Beauty,Perfume,4,1200,15,Vodafone Cash,Returned,4
+ORD-1111,2025-07-30,Mohamed Adel,mohamed.adel2@gmail.com,01158891637,Aswan,beauty,Perfume,5,1200,0,Vodafone Cash,Delivered,3
+ORD-1371,11.27.2025,rania adel,rania.adel91@gmail.com,01245056658,Suez,Beauty,Hair Dryer,1,800,5%,Fawry,Cancelled,5
+ORD-1093,2025-03-30,Khaled Mahmoud,khaled.mahmoud90@gmail.com,012992937,Alexandria,Beauty,Hair Dryer,,EGP 800,0,COD,Shipped,5
+ORD-1042,2025-03-09,Mostafa Said,mostafa.said99@gmail.com,01506537947,Luxor,Home & Kitchen,Cookware Set,4,1800,0%,Instapay,Delivered,5
+ORD-1415,2025-10-15,Nour Mahmoud,nour.mahmoud41@gmail.com,01199140388,luxor,Books,Study Guide,,300,20,Credit Card,Delivered,3
+ORD-1408,2025-01-12,Rania Ibrahim,rania.ibrahim23@gmail.com,01111005912, Giza ,Books,Novel,1,180,,Cash on Delivery,Delivered,1
+ORD-1200,2025-08-09,Youssef Mahmoud,youssef.mahmoud57gmail.com,01227624671,Luxor,Electronics,Wireless Earbuds,1,850,5,Vodafone Cash,Delivered,1
+ORD-1503,24/03/2025,Sara Hassan,sara.hassan34@gmail.com,01591279970,Mansoura,Beauty,Face Cream,4,EGP 350,0%,Instapay,Shipped,
+ORD-1081,17/10/2025,mona hassan,mona.hassan81@gmail.com,01027706324,Mansoura,Books,Self-Help Book,5,220,20%,Cash on Delivery,Delivered,3
+ORD-1389,15-Jun-2025,Tarek Hassan,tarek.hassan20@gmail.com,01533337320,Suez,Books,Novel,2,180,,Fawry,Cancelled,4
+ORD-1254,,  Mostafa Farouk  ,mostafa.farouk23@gmail.com,01138167423,Luxor,Beauty,Perfume,1,1200,15,Instapay,Shipped,5
+ORD-1573,2025-05-15,Sara Adel,sara.adel10@gmail.com,01069993934,Suez,Home & Kitchen,Bed Sheet Set,2,650,15,Fawry,Cancelled,
+ORD-1105,31-May-2025,MOHAMED NABIL,mohamed.nabil82@gmail.com,,Alexandria,Home & Kitchen,Cookware Set,5,1800,20,Credit Card,Delivered,5
+ORD-1406,2025-03-18,Salma Farouk,salma.farouk42@gmail.com,01059709962,Tanta,Home & Kitchen,Coffee Maker,1,1500,20,Vodafone Cash,Cancelled,3
+ORD-1136,03-Jun-2025,tarek fathy,tarek.fathy13@gmail.com,01271754558,Assiut,Home & Kitchen,Coffee Maker,2,1500,,Fawry,Delivered,
+ORD-1404,2025-11-09,MOHAMED IBRAHIM,mohamed.ibrahim2@gmail.com,01215532341, Alexandria ,Beauty,Hair Dryer,1,800,15%,Instapay,Delivered,2
+ORD-1050,30-Jul-2025,  Khaled Ibrahim  ,khaled.ibrahim41@gmail.com,01228922680, Tanta ,Beauty,Shampoo,4,150,,Vodafone Cash,Shipped,
+ORD-1415,2025-10-15,Nour Mahmoud,nour.mahmoud41@gmail.com,01199140388,luxor,Books,Study Guide,,300,20,Credit Card,Delivered,3
+ORD-1425,28/07/2025,Salma Nabil,salma.nabil89@gmail.com,01081721436,Giza,Books ,Kids Story Book,one,120,0%,Vodafone Cash,Cancelled,3
+ORD-1134,14/11/2025,Dina Fathy,dina.fathy63@gmail.com,012639208,Cairo,Beauty ,Hair Dryer,3,800,5,Vodafone Cash,Delivered,
+ORD-1546,2025-01-05,Salma Fathy,salma.fathy39gmail.com,01004520360,Suez,Electronics,Wireless Earbuds,4,850,,Credit Card,Delivered,4
+ORD-1434,2025-03-16,  Mohamed Adel  ,mohamed.adel49@gmail.com,01013477894,ALEXANDRIA,Books ,Kids Story Book,2,120,10%,cod,Delivered,5
+ORD-1297,17/09/2025,Dina Adel,dina.adel54gmail.com,01500025895,Alexandria,Home & Kitchen,Blender,2,900,,Vodafone Cash,Shipped,1
+ORD-1487,2025-10-21,Mohamed Farouk,mohamed.farouk10@gmail.com,01249029502,Giza,beauty,Shampoo,3,150 EGP,,Credit Card,Delivered,5
+ORD-1467,20/08/2025,Khaled Zaki,khaled.zaki28@gmail.com,01545493036,Giza,Books ,Kids Story Book,1,120,20,Instapay,Cancelled,1
+ORD-1007,08/04/2025,Ahmed Fathy,ahmed.fathy8@gmail.com,01588208121,Port Said,Beauty,Face Cream,2,350,,Credit Card,Delivered,2
+ORD-1447,2025-10-31,MOHAMED IBRAHIM,,01571200720,giza,Books,Kids Story Book,4,120,,Cash on Delivery,Shipped,1
+ORD-1041,11-Feb-2025,  Nour Samir  ,nour.samir91@gmail.com,01552816850,Port Said,Fashion,Sneakers,1,1100,0%,Cash on Delivery,Cancelled,2
+ORD-1554,2025-04-11,Tarek Hassan,tarek.hassan77@gmail.com,01575691983,suez,Home & Kitchen,Coffee Maker,1,1500 EGP,15%,Instapay,Delivered,2
+ORD-1444,2025-03-14,Khaled Samir,,01202369362,Alexandria,home & kitchen,Blender,2,900,0%,Vodafone Cash,Shipped,5
+ORD-1327,16/08/2025,Youssef Hassan,youssef.hassan46@gmail.com,01160914985,Cario,Home & Kitchen,Blender,5,900,0%,Instapay,Returned,3
+ORD-1096,18/01/2025,Mona Adel,mona.adel10@gmail.com,01118159970,Port Said,Beauty,Perfume,2,1200,0%,Fawry,Shipped,5
+ORD-1507,08-May-2025,ali farouk,ali.farouk74@gmail.com,01180274812,Suez,Books,Study Guide,2,15000,10%,Vodafone Cash,Delivered,3
+ORD-1270,31/03/2025,  Tarek Nabil  ,tarek.nabil45@gmail.com,01291025625,Alexandria,Electronics,Wireless Earbuds,2,850,,Vodafone Cash,Cancelled,6
+ORD-1153,22/03/2025,Salma Mahmoud,salma.mahmoud39@gmail.com,01204608432,Luxor,Beauty,Lipstick,1,200,0%,Instapay,Delivered,4
+ORD-1590,2025-05-05,Tarek Zaki,tarek.zaki27@gmail.com,01533761851,giza,Beauty,Lipstick,2,200,0%,Credit Card,Delivered,4
+ORD-1419,11/07/2025,Tarek Farouk,tarek.farouk33@gmail.com,01261470798,Suez,Home & Kitchen,Cookware Set,4,1800,0%,Credit Card,Shipped,4
+ORD-1520,01-Jan-2025,Hana Samir,hana.samir65@gmail.com,01524672879,Suez,Books,Self-Help Book,2,220,0%,Cash on Delivery,Delivered,4
+ORD-1484,11-Aug-2025,  Mohamed Hassan  ,mohamed.hassan98@gmail.com,, Port Said ,Electronics,Phone Case,4,120,,Fawry,Cancelled,1
+ORD-1565,,  Mostafa Samir  ,mostafa.samir83@gmail.com,01188217648,Alexandria,Electronics,Wireless Earbuds,5,850,0%,Cash on Delivery,Returned,4
+ORD-1433,28/06/2025,Tarek Mahmoud,tarek.mahmoud53@gmail.com,01192435885,Aswan,Books,Self-Help Book,2,220,,Instapay,Delivered,5
+ORD-1504,08/03/2025,Rania Ibrahim,rania.ibrahim47@gmail.com,01083200487,Assiut,Books,Self-Help Book,1,220,0%,Fawry,Delivered,4
+ORD-1338,2025-11-06,  Ahmed Samir  ,ahmed.samir91@gmail.com,01008358328,Cairo,Home & Kitchen,Blender,1,900,,Fawry,Returned,4
+ORD-1311,2025-12-04,Youssef Hassan,youssef.hassan95@gmail.com,01113614878,Assiut,Beauty,Face Cream,1,350,0,Vodafone Cash,Delivered,4
+ORD-1275,,  Mohamed Hassan  ,mohamed.hassan45@gmail.com,01105690674,Mansoura,Beauty,Shampoo,1,150,0,Cash on Delivery,Cancelled,2
+ORD-1235,07.28.2025,Salma Zaki,salma.zaki47@gmail.com,01104687506, Mansoura ,Home & Kitchen,Coffee Maker,-2,1500,,Cash on Delivery,Delivered,5
+ORD-1514,2025-10-16,Ahmed Mahmoud,,01104998094,Suez,Books,Novel,2,180,10%,Fawry,Shipped,4
+ORD-1479,2025-08-09,Khaled Ibrahim,khaled.ibrahim63@gmail.com,01193844013,luxor,Home & Kitchen,Air Fryer,1,2400,5%,Instapay,Cancelled,
+ORD-1381,2025-09-05,Salma Fathy,salma.fathy28@gmail.com,01514855245,Cairo,Books,Study Guide,3,300,0%,Cash on Delivery,Delivered,2
+ORD-1225,2025-06-02,Mona Farouk,mona.farouk75@gmail.com,01154492683,Alexandria,Electronics,Bluetooth Speaker,1,700,5,Instapay,Delivered,5
+ORD-1036,2025-03-14,Ali Zaki,ali.zaki54@gmail.com,,LUXOR,Beauty,Perfume,1,,0%,Instapay,Cancelled,4
+ORD-1073,2025-05-05,Nour Samir,nour.samir73@gmail.com,01180737416,Luxor,Beauty,Shampoo,3,150,,Cash on Delivery,Returned,5
+ORD-1091,2025-11-27,Mostafa Ibrahim,mostafa.ibrahim43@gmail.com,01029667066,Port Said,Electronics,Smart Watch,5,2200,20%,Credit Card,Delivered,4
+ORD-1026,2025-12-06,Ahmed Said,ahmed.said76@gmail.com,01518702621,Aswan,Beauty,Lipstick,1,200,5%,Credit Card,Cancelled,
+ORD-1303,2025-10-15,Khaled Ibrahim,khaled.ibrahim83@gmail.com,01253307704,luxor,Fashion,T-Shirt,2,250,,Cash on Delivery,Delivered,1
+ORD-1592,2025-03-01,Ali Ibrahim,ali.ibrahim76@gmail.com,01184572026,Tanta,Beauty,Lipstick,5,200,,Credit Card,Delivered,2
+ORD-1056,2025-02-01,Sara Zaki,sara.zaki85@gmail.com,01178585497,Aswan,Books,Study Guide,1,300,,Cash on Delivery,Shipped,4
+ORD-1379,08-Jan-2025,Mohamed Samir,mohamed.samir15@gmail.com,01587290477,MANSOURA,Fashion,T-Shirt,3,250,0%,Credit Card,Delivered,5
+ORD-1265,2025-03-12,Youssef Adel,youssef.adel27@gmail.com,01059126620,CAIRO,Fashion,Handbag,5,950,15,Instapay,Delivered,3
+ORD-1564,2025-11-24,Ali Fathy,ali.fathy67@gmail.com,01257353236,Aswan,Fashion,Jeans,5,600,,Credit Card,Delivered,1
+ORD-1459,2025-12-15,Rania Farouk,,01196384526,Giza,Beauty,Perfume,2,1200,10%,Credit Card,Shipped,4
+ORD-1386,2025-11-07,Khaled Ibrahim,khaled.ibrahim83@gmail.com,01035996605, Suez ,Books,Study Guide,4,300,0%,Vodafone Cash,Delivered,5
+ORD-1575,09/11/2025,Ahmed Hassan,ahmed.hassan95@gmail.com,01037565896,Giza,Electronics,Smart Watch,2,2200,10,Credit Card,Delivered,2
+ORD-1569,2025-09-30,Ahmed Fathy,ahmed.fathy61@gmail.com,015731922,Mansoura,Beauty,Lipstick,5,200,,Vodafone Cash,Delivered,
+ORD-1363,06-Nov-2025,Dina Said,dina.said93gmail.com,01068761648,Cairo,Books,Novel,3,180,,Fawry,Delivered,4
+ORD-1325,05.23.2025,TAREK IBRAHIM,tarek.ibrahim79gmail.com,01567033626,Suez,Electronics,Power Bank,4,450 EGP,,Fawry,Returned,5
+ORD-1168,16-Aug-2025,Omar Ibrahim,omar.ibrahim88@gmail.com,01557013290,Tanta,Books,Novel,1,180,0%,Vodafone Cash,Delivered,5
+ORD-1251,01-Aug-2025,Mona Mahmoud,mona.mahmoud25@gmail.com,,Suez,Fashion,T-Shirt,-1,250,20%,Fawry,Delivered,4
+ORD-1560,04-Jun-2025,mohamed farouk,mohamed.farouk36@gmail.com,01042614048,Aswan,Beauty,Lipstick,5,200,0,Cash on Delivery,Delivered,4
+ORD-1396,17/12/2025,Tarek Hassan,tarek.hassan12@gmail.com,01150800463,MANSOURA,Beauty,Hair Dryer,1,800,10%,Vodafone Cash,Delivered,
+ORD-1421,2025-04-21,ALI MAHMOUD,ali.mahmoud54@gmail.com,01014247310,Suez,Electronics,Power Bank,2,450,,Credit Card,Delivered,
+ORD-1478,08.08.2025,Ali Hassan,ali.hassan13@gmail.com,01003083566,MANSOURA,Beauty,Lipstick,-4,200,20%,Vodafone Cash,Delivered,5
+ORD-1458,2025-06-09,Salma Mahmoud,salma.mahmoud7@gmail.com,01017075681,Mansoura,Beauty,Perfume,4,1200,,Instapay,Delivered,2
+ORD-1466,2025-04-18,NOUR NABIL,nour.nabil58@gmail.com,01035462127,Giza,Fashion,Jeans,2,600 EGP,0%,Instapay,Cancelled,3
+ORD-1287,31/01/2025,Rania Said,rania.said2@gmail.com,01584984362,Port Said,electronics,Smart Watch,1,2200,10%,Fawry,Delivered,5
+ORD-1499,2025-01-18,Salma Samir,salma.samir24@gmail.com,01288966997,CAIRO,Home & Kitchen,Coffee Maker,2,1500,,Credit Card,Delivered,4
+ORD-1224,2025-04-12,Ahmed Zaki,ahmed.zaki93@gmail.com,,Cairo,Home & Kitchen,Coffee Maker,2,1500,,Cash on Delivery,Returned,5
+ORD-1189,2025-01-22,Mostafa Nabil,mostafa.nabil24@gmail.com,012525782,Tanta,Fashion,T-Shirt,3,250,10,Instapay,Cancelled,
+ORD-1298,29/04/2025,Rania Said,rania.said81@gmail.com,,Aswan,Fashion,Hoodie,1,700,15,Credit Card,Delivered,5
+ORD-1234,02.26.2025,Hana Nabil,hana.nabil25@gmail.com,01119212493,Cairo,Fashion,Hoodie,2,700,,Cash on Delivery,Returned,4
+ORD-1370,2025-11-09,Salma Said,salma.said25@gmail.com,01192587964,Luxor,Electronics,Power Bank,2,450,10%,Fawry,Delivered,5
+ORD-1314,12-Mar-2025,Mona Zaki,mona.zaki92@gmail.com,01566708061,Alexandria,Beauty,Perfume,5,1200,15%,Instapay,Delivered,4
+ORD-1343,17/12/2025,Khaled Mahmoud,khaled.mahmoud33@gmail.com,01222870562, Suez ,Home & Kitchen,Cookware Set,2,1800,20,Credit Card,Delivered,5
+ORD-1429,2025-11-22,Youssef Hassan,youssef.hassan72@gmail.com,,Alexandria,Books,Kids Story Book,1,,5%,Credit Card,Delivered,
+ORD-1461,2025-04-07,Youssef Adel,,01520078436,Mansoura,Beauty,Hair Dryer,2,800,,Fawry,Delivered,2
+ORD-1493,18-Dec-2025,Ahmed Hassan,ahmed.hassan22@gmail.com,01254428679,Luxor,Books,Kids Story Book,5,120,10%,Credit Card,Shipped,
+ORD-1384,04.26.2025,  Dina Samir  ,dina.samir95@gmail.com,01172450184,Assiut,Home & Kitchen,Air Fryer,2,2400,0%,visa,Delivered,5
+ORD-1532,30/12/2025,Nour Said,nour.said72@gmail.com,01183391218,Port Said,Books,Study Guide,2,300,0%,cod,Delivered,
+ORD-1152,,Mostafa Hassan,mostafa.hassan90@gmail.com,01016451046,Port Said,Electronics,Bluetooth Speaker,1,700,0%,Vodafone Cash,Delivered,3
+ORD-1264,2025-04-18,Ali Hassan,ali.hassan23@gmail.com,01220865675,Suez,Home & Kitchen,Blender,2,900,15%,Vodafone Cash,Delivered,5
+ORD-1397,16-Apr-2025,Dina Samir,dina.samir89@gmail.com,01152635602,Tanta,Fashion,Hoodie,1,700,0,Credit Card,Returned,4
+ORD-1527,2025-03-07,Mohamed Said,mohamed.said46@gmail.com,01047264261,Suez,Beauty,Shampoo,2,150,,,Delivered,5
+ORD-1480,22/02/2025,Ali Hassan,ali.hassan7@gmail.com,01044920749,Port Said,Electronics,Wireless Earbuds,3,850,,Fawry,Delivered,5
+ORD-1376,2025-03-12,tarek samir,tarek.samir96@gmail.com,01077633691,Assiut,Home & Kitchen ,Air Fryer,5,2400,0%,Vodafone Cash,Delivered,5
+ORD-1141,19-Mar-2025,Ahmed Said,ahmed.said37@gmail.com,01031207356,Giza,Home & Kitchen,Air Fryer,1,2400,10%,Vodafone Cash,Returned,3
+ORD-1596,,Rania Mahmoud,,,Tanta,Beauty,Face Cream,1,350,,  fawry,Cancelled,4
+ORD-1150,2025-09-01,OMAR ADEL,omar.adel65@gmail.com,01178376938,Assiut,Home & Kitchen,Air Fryer,1,2400,10,Cash on Delivery,Returned,2
+ORD-1333,24-Jun-2025,Hana Zaki,hana.zaki55@gmail.com,01120368499,Mansoura,Home & Kitchen,Coffee Maker,1,1500,10%,Instapay,Returned,4
+ORD-1087,02-Dec-2025,Mona Farouk,mona.farouk93@gmail.com,01218023806,Suez,electronics,Phone Case,4,120,0,Credit Card,Cancelled,4
+ORD-1147,03/12/2025,Khaled Nabil,khaled.nabil41@gmail.com,01266593983,PORT SAID,books,Kids Story Book,1,120,10,COD,Delivered,1
+ORD-1463,02-Jan-2025,Mona Zaki,,01121464493,Assiut,Beauty,Shampoo,1,150,0,Fawry,Shipped,4
+ORD-1148,12.20.2025,Hana Zaki,hana.zaki74gmail.com,01222459334,Suez,Home & Kitchen,Air Fryer,2,2400,10%,Vodafone Cash,Delivered,3
+ORD-1267,2025-10-27,Rania Farouk,rania.farouk16@gmail.com,01108751029,Cairo,Electronics,Phone Case,1,120,20%,Instapay,Returned,5
+ORD-1339,22/03/2025,Ahmed Farouk,ahmed.farouk89@gmail.com,01066241118, Luxor ,Beauty,Perfume,-2,1200,0%,Vodafone Cash,Delivered,3
+ORD-1209,02.13.2025,Mostafa Samir,mostafa.samir74@gmail.com,01117342069,ASWAN,Home & Kitchen,Blender,4,,0%,Vodafone Cash,Delivered,5
+ORD-1465,01/09/2025,Mostafa Hassan,mostafa.hassan63@gmail.com,, Tanta ,Fashion,T-Shirt,2,250,10%,Cash on Delivery,Cancelled,2
+ORD-1276,2025-04-07,Mohamed Said,mohamed.said36@gmail.com,01509310668,Assiut,Books,Self-Help Book,1,220,0%,Cash on Delivery,Delivered,4
+ORD-1043,2025-11-25,Mona Zaki,mona.zaki92@gmail.com,01212478261,mansoura,Home & Kitchen,Air Fryer,5,2400,20%,Vodafone Cash,Returned,4
+ORD-1360,,Mostafa Fathy,mostafa.fathy80@gmail.com,01048736826,Luxor,Home & Kitchen,Bed Sheet Set,5,,0%,Instapay,Delivered,3
+ORD-1048,15/03/2025,Mostafa Ibrahim,mostafa.ibrahim83@gmail.com,01092755719,Tanta,Fashion,T-Shirt,5,250,0%,Instapay,Delivered,
+ORD-1167,2025-02-24,Salma Ibrahim,salma.ibrahim69@gmail.com,01193827615,Suez,Electronics,Bluetooth Speaker,3,700,10%,Fawry,Delivered,3
+ORD-1517,2025-06-05,Rania Ibrahim,rania.ibrahim46@gmail.com,011978570,Giza,Beauty,Hair Dryer,1,800,,Credit Card,Shipped,3
+ORD-1239,2025-12-22,Ali Mahmoud,ali.mahmoud73@gmail.com,01552170730,Cairo,Fashion,Hoodie,5,700,10%,Instapay,Delivered,5
+ORD-1017,07-Nov-2025,Tarek Said,tarek.said14@gmail.com,01563193149,Giza,Home and Kitchen,Blender,1,900,20,Fawry,Cancelled,N/A
+ORD-1233,2025-12-11,Tarek Samir,tarek.samir46@gmail.com,01017537030,assiut,Electronics,Bluetooth Speaker,1,700,,Credit Card,Delivered,4
+ORD-1574,2025-12-09,  Sara Said  ,sara.said2@gmail.com,01520217075,mansoura,Fashion,Handbag,2,950,,Vodafone Cash,Delivered,3
+ORD-1348,20/06/2025,Mostafa Fathy,mostafa.fathy47@gmail.com,015601382,Giza,Books,Novel,3,180,,Cash on Delivery,Shipped,1
+ORD-1049,2025-03-04,Mohamed Nabil,mohamed.nabil92@gmail.com,01251884422,PORT SAID,beauty,Face Cream,1,350,20%,Fawry,Cancelled,
+ORD-1048,15/03/2025,Mostafa Ibrahim,mostafa.ibrahim83@gmail.com,01092755719,Tanta,Fashion,T-Shirt,5,250,0%,Instapay,Delivered,
+ORD-1500,2025-02-05,Tarek Said,tarek.said14@gmail.com,,Cairo,Home & Kitchen,Blender,2,900,20,Cash on Delivery,Cancelled,4
+ORD-1029,2025-11-18,Salma Hassan,,01221456232,Assiut,Home & Kitchen,Blender,1,900,15,Credit Card,Returned,5
+ORD-1053,2025-01-12,Hana Nabil,hana.nabil28@gmail.com,01279748016,Port Said,Home & Kitchen,Coffee Maker,1,1500,,Instapay,Cancelled,5
+ORD-1349,2025-03-01,Ali Ibrahim,ali.ibrahim76gmail.com,01103571343, Mansoura ,Beauty,Perfume,1,1200,,Cash on Delivery,Delivered,5
+ORD-1268,2025-08-16,Youssef Mahmoud,youssef.mahmoud46@gmail.com,01003032432,ASWAN,Home & Kitchen,Cookware Set,1,1800,10,Credit Card,Shipped,5
+ORD-1440,2025-09-20,Hana Hassan,,01123959473,Aswan,Fashion,Sneakers,1,1100,10,Fawry,Shipped,N/A
+ORD-1385,2025-10-27,Ali Nabil,ali.nabil29@gmail.com,01237660144,Suez,beauty,Lipstick,1,200,15,Fawry,Shipped,5
+ORD-1263,14-Dec-2025,Salma Fathy,salma.fathy14@gmail.com,01552437729,Suez,Home & Kitchen,Bed Sheet Set,1,650,10%,Fawry,Delivered,2
+ORD-1139,2025-04-01,Ali Fathy,ali.fathy82@gmail.com,01278317456,Aswan,Fashion,Handbag,5,950 EGP,15,Instapay,Delivered,1
+ORD-1405,10/10/2025,Nour Farouk,nour.farouk85@gmail.com,01002676720,Assiut,fashion,Handbag,5,950,15,Credit Card,Shipped,5
+ORD-1214,2025-08-20,  Ali Fathy  ,ali.fathy7@gmail.com,01018961642,ALEXANDRIA,Electronics,Phone Case,-3,120,15,Vodafone Cash,Cancelled,5
+ORD-1229,13/02/2025,Khaled Hassan,khaled.hassan3@gmail.com,01085641118,Tanta,Books,Study Guide,3,300,5,Vodafone Cash,Delivered,5
+ORD-1317,2025-08-26,omar said,omar.said59@gmail.com,01209705277,Alexandria,Beauty,Perfume,4,1200,,Fawry,Cancelled,5
+ORD-1066,2025-06-14,Youssef Zaki,youssef.zaki40@gmail.com,,Mansoura,Fashion,Handbag,,950,5%,Vodafone Cash,Delivered,5
+ORD-1407,2025-06-20,tarek fathy,,01537660465,TANTA,Beauty,Perfume,1,1200,,Vodafone Cash,Returned,4
+ORD-1166,2025-03-09,  Rania Nabil  ,rania.nabil40@gmail.com,01573329456,Alexandria,Beauty,Shampoo,1,150,20,Credit Card,Shipped,2
+ORD-1387,2025-05-10,Salma Mahmoud,salma.mahmoud32@gmail.com,01274238856,Giza,Electronics,Bluetooth Speaker,3,700,20,Credit Card,Returned,4
+ORD-1453,2025-07-19,hana farouk,hana.farouk55@gmail.com,01501242446,Alexandria,Electronics,Smart Watch,3,2200,0%,COD,Delivered,
+ORD-1490,,Youssef Ibrahim,youssef.ibrahim52@gmail.com,01119259679,Alexandria,Beauty,Hair Dryer,3,800,10%,Cash on Delivery,Shipped,
+ORD-1089,2025-10-31,Salma Said,salma.said34@gmail.com,01555743132,GIZA,Beauty,Perfume,1,1200,,Instapay,Delivered,4
+ORD-1508,2025-10-30,Tarek Mahmoud,tarek.mahmoud45@gmail.com,01003995297,Tanta,Fashion,T-Shirt,2,250,15%,Cash on Delivery,Delivered,
+ORD-1390,15/05/2025,Mona Farouk,mona.farouk46@gmail.com,01238921878,Cairo,Home & Kitchen,Bed Sheet Set,4,650,,Credit Card,Delivered,4
+ORD-1285,2025-09-12,Hana Farouk,hana.farouk75@gmail.com,01113503058,Port Said,Beauty,Shampoo,5,150,10,Credit Card,Delivered,3
+ORD-1299,2025-05-06,Nour Hassan,nour.hassan19@gmail.com,01017911244,Gizah,Fashion,Handbag,4,950,20,Vodafone Cash,Cancelled,1
+ORD-1192,04/01/2025,Dina Adel,dina.adel72@gmail.com,01132648704,Tanta,Beauty,Perfume,one,1200,15,Credit Card,Delivered,5
+ORD-1489,2025-10-21,Ahmed Nabil,ahmed.nabil76@gmail.com,01517706736, Alexandria ,Home & Kitchen,Blender,-5,900,,Credit Card,Delivered,5
+ORD-1435,02-Oct-2025,Rania Ibrahim,rania.ibrahim88gmail.com,01001594463,Alexandria,Electronics,Phone Case,2,120,0%,Instapay,Delivered,
+ORD-1048,15/03/2025,Mostafa Ibrahim,mostafa.ibrahim83@gmail.com,01092755719,Tanta,Fashion,T-Shirt,5,250,0%,Instapay,Delivered,
+ORD-1109,2025-03-24,Youssef Farouk,youssef.farouk62gmail.com,01019721811,Assiut,Beauty,Hair Dryer,1,800,10%,Cash on Delivery,Delivered,1
+ORD-1552,12.25.2025,Hana Samir,hana.samir20@gmail.com,01184540182,Cairo,Beauty,Shampoo,2,150,0,Credit Card,Cancelled,4
+ORD-1103,2025-08-05,Mona Nabil,mona.nabil60@gmail.com,01591085899,Mansoura,Home & Kitchen,Bed Sheet Set,4,650,,Vodafone Cash,Cancelled,4
+ORD-1051,2025-09-15,Khaled Said,khaled.said80@gmail.com,010010943, Cairo ,Books,Novel,1,180,10,Credit Card,Delivered,5
+ORD-1524,10-Jul-2025,youssef hassan,youssef.hassan77@gmail.com,01148942046, Tanta ,Home & Kitchen,Bed Sheet Set,1,650,5,Vodafone Cash,Delivered,5
+ORD-1494,24/06/2025,Nour Ibrahim,nour.ibrahim42@gmail.com,01525629269,Assiut,Books,Novel,4,180,0%,Vodafone Cash,Delivered,
+ORD-1231,04/10/2025,Sara Zaki,sara.zaki72gmail.com,01594200749,TANTA,Fashion,Sneakers,1,1100,,Credit Card,Cancelled,3
+ORD-1335,28/12/2025,Omar Ibrahim,omar.ibrahim67@gmail.com,01003296334,Cairo,Books,Novel,3,180,,Credit Card,Delivered,
+ORD-1217,,Rania Adel,rania.adel24@gmail.com,01216800610,Luxor,Books,Study Guide,5,300,10%,Cash on Delivery,Delivered,5
+ORD-1334,2025-01-15,hana farouk,hana.farouk4@gmail.com,01578274117,Giza,Books,Self-Help Book,1,,,Fawry,Cancelled,2
+ORD-1418,22-Jan-2025,Rania Farouk,rania.farouk18@gmail.com,,Luxor,Fashion,Hoodie,two,700,0%,Instapay,Delivered,5
+ORD-1313,2025-04-11,Dina Ibrahim,dina.ibrahim5@gmail.com,01566144942,Tanta,Home & Kitchen,Blender,4,900,,Credit Card,Delivered,
+ORD-1455,2025-08-10,Hana Samir,hana.samir25@gmail.com,010378765,Cairo,Home & Kitchen,Coffee Maker,,1500,20,Cash on Delivery,Shipped,5
+ORD-1125,2025-01-24,Mona Ibrahim,mona.ibrahim67@gmail.com,01298926659,suez,Beauty,Lipstick,1,200,15%,Credit Card,Delivered,5
+ORD-1185,2025-05-03,Youssef Adel,youssef.adel59@gmail.com,01077262570,Giza,Home & Kitchen,Bed Sheet Set,1,650,0%,Vodafone Cash,Delivered,
+ORD-1320,2025-10-07,Mostafa Zaki,mostafa.zaki27@gmail.com,01259821766,Tanta,beauty,Shampoo,1,150,,Credit Card,Delivered,
+ORD-1064,04.06.2025,Hana Farouk,,01168705685,Port Said,Home & Kitchen,Blender,1,900,15,Credit Card,Delivered,3
+ORD-1323,2025-07-08,Mona Samir,mona.samir31@gmail.com,,Giza,Electronics,Phone Case,3,120,,Vodafone Cash,Returned,4
+ORD-1188,2025-10-24,Salma Mahmoud,salma.mahmoud86@gmail.com,01574924243,Alexandria,Home & Kitchen,Coffee Maker,3,1500,,Credit Card,Delivered,3
+ORD-1445,2025-05-13,Salma Mahmoud,salma.mahmoud86@gmail.com,01293306745,Mansoura,Home & Kitchen,Coffee Maker,3,1500,15%,Credit Card,Delivered,4
+ORD-1568,09/02/2025,omar adel,omar.adel86@gmail.com,011957875, Giza ,home & kitchen,Air Fryer,3,2400,0%,Fawry,Shipped,5
+ORD-1292,2025-10-19,Mohamed Farouk,mohamed.farouk60@gmail.com,01587112166, Aswan ,Beauty,Face Cream,4,350,20%,Cash on Delivery,Shipped,4
+ORD-1009,20-May-2025,Sara Mahmoud,sara.mahmoud82@gmail.com,01201640052,Suez,Books,Self-Help Book,two,220,10,Vodafone Cash,Delivered,3
+ORD-1201,2025-10-30,Tarek Mahmoud,tarek.mahmoud95@gmail.com,01261655650,Cairo,Electronics,Wireless Earbuds,1,850,0%,Fawry,Delivered,5
+ORD-1486,2025-12-12,Sara Farouk,sara.farouk30@gmail.com,01252356178,Luxor,Beauty,Shampoo,2,150,0%,Credit Card,Delivered,0
+ORD-1556,05.07.2025,Nour Fathy,nour.fathy98@gmail.com,01076634933,GIZA,Books,Study Guide,3,300,0%,Fawry,Cancelled,5
+ORD-1491,,Nour Said,nour.said78@gmail.com,01014578870,alexandria,Fashion,Handbag,2,950,,Fawry,Returned,4
+ORD-1178,13/02/2025,sara said,sara.said4@gmail.com,, Port Said ,Home & Kitchen,Coffee Maker,5,"EGP 1,500",,Cash on Delivery,Delivered,
+ORD-1361,19/11/2025,Dina Mahmoud,dina.mahmoud69@gmail.com,01574722640,Suez,Home & Kitchen,Bed Sheet Set,1,650,,Cash on Delivery,Shipped,5
+ORD-1069,27/11/2025,Tarek Ibrahim,tarek.ibrahim6@gmail.com,01540148902,Suez,Beauty,Lipstick,3,200,10,Instapay,Delivered,2
+ORD-1570,2025-02-16,nour farouk,nour.farouk66@gmail.com,01223120219,Cairo,Electronics,Phone Case,4,120,0,Fawry,Delivered,5
+ORD-1179,,dina fathy,dina.fathy90gmail.com,01041792911,Suez,Fashion,Hoodie,1,700,5,Credit Card,Returned,5
+ORD-1599,2025-04-22,ALI FATHY,ali.fathy95@gmail.com,01111732772,Suez,Home & Kitchen,Bed Sheet Set,1,650,0,Vodafone Cash,Delivered,5
+ORD-1518,2025-05-19,Salma Samir,salma.samir65@gmail.com,01597040953,Tanta,beauty,Shampoo,1,150,,Credit Card,Delivered,
+ORD-1485,,nour adel,nour.adel64@gmail.com,015207266,Suez,Fashion,T-Shirt,2,250,,Vodafone Cash,Delivered,5
+ORD-1525,2025-10-03,Youssef Adel,youssef.adel29@gmail.com,01062354662, Luxor ,Beauty,Hair Dryer,1,800,10%,Credit Card,Delivered,5
+ORD-1038,,Rania Fathy,rania.fathy89@gmail.com,01036968164,Alex,Electronics,Bluetooth Speaker,3,700,0%,Credit Card,Returned,5
+ORD-1437,26/09/2025,Ahmed Nabil,ahmed.nabil50@gmail.com,01221962633,Giza,Beauty,Lipstick,3,200,0%,Vodafone Cash,Delivered,1
+ORD-1186,2025-07-07,Ahmed Mahmoud,ahmed.mahmoud83@gmail.com,01125381793,Port Said,electronics,Bluetooth Speaker,5,700,10,Instapay,Delivered,5
+ORD-1533,2025-03-31,Mohamed Zaki,mohamed.zaki56@gmail.com,01089876108,Mansoura,Fashion,Jeans,1,600,,Fawry,Delivered,
+ORD-1245,2025-07-11,Tarek Said,,01253666845,luxor,Books,Novel,1,180 EGP,10,Cash on Delivery,Delivered,5
+ORD-1205,05.23.2025,Tarek Hassan,tarek.hassan63@gmail.com,01059416516,Mansoura,Electronics,Power Bank,1,450,15,Instapay,Cancelled,
+ORD-1070,2025-12-19,ALI MAHMOUD,ali.mahmoud56@gmail.com,01550477358,Alexandria,Beauty,Face Cream,1,350,10,Cash on Delivery,Delivered,2
+ORD-1085,,Mohamed Zaki,mohamed.zaki20@gmail.com,01046303161,Port Said,Books,Self-Help Book,1,220,0%,Vodafone Cash,Delivered,1
+ORD-1431,2025-04-26,ahmed samir,ahmed.samir42gmail.com,01267932798,PORT SAID,Beauty,Hair Dryer,2,800,5%,Cash on Delivery,Delivered,5
+ORD-1222,2025-11-28,  Tarek Said  ,tarek.said26@gmail.com,01037548214,Luxor,Electronics,Smart Watch,3,2200,0%,Vodafone Cash,Delivered,4
+ORD-1542,24/01/2025,Rania Zaki,rania.zaki52@gmail.com,01543574835,Mansoura,home & kitchen,Bed Sheet Set,1,650,0%,Instapay,Shipped,5
+ORD-1127,07-Nov-2025,Youssef Said,youssef.said53@gmail.com,01198425799,SUEZ,Fashion,Hoodie,-5,700,20,Instapay,Delivered,
+ORD-1199,2025-07-27,Nour Said,nour.said14@gmail.com,01120101702,Aswan,Beauty,Shampoo,5,150,10,Instapay,Shipped,5
+ORD-1227,2025-09-06,Mostafa Said,,012432701,Aswan,Home & Kitchen,Bed Sheet Set,1,650,,Vodafone Cash,Delivered,3
+ORD-1031,2025-08-21,Ali Zaki,ali.zaki96@gmail.com,01079640537,Giza,Fashion,Hoodie,3,700,15,Credit Card,Cancelled,1
+ORD-1547,,omar ibrahim,omar.ibrahim53@gmail.com,01006968018,Mansoura,Books,Kids Story Book,1,120,,Vodafone Cash,Returned,3
+ORD-1522,03/10/2025,Hana Hassan,hana.hassan60@gmail.com,01217468135,Suez,Home & Kitchen,Cookware Set,1,1800,10,Fawry,Shipped,4
+ORD-1500,2025-02-05,Tarek Said,tarek.said14@gmail.com,,Cairo,Home & Kitchen,Blender,2,900,20,Cash on Delivery,Cancelled,4
+ORD-1236,31-Oct-2025,  Nour Farouk  ,nour.farouk31@gmail.com,01283199717,Cairo,Beauty,Perfume,3,"EGP 1,200",,Cash on Delivery,Cancelled,3
+ORD-1341,15-Mar-2025,Hana Said,hana.said63@gmail.com,01597893074,Aswan,Home & Kitchen,Bed Sheet Set,1,650,,Fawry,Cancelled,4
+ORD-1037,23-Apr-2025,Ahmed Hassan,ahmed.hassan28@gmail.com,01251076226,Suez,Home & Kitchen,Air Fryer,4,2400,10,Fawry,Delivered,0
+ORD-1208,04-Aug-2025,Ali Hassan,ali.hassan83@gmail.com,01106345911,Alexandria,Electronics,Power Bank,3,450,,Vodafone Cash,Returned,5
+ORD-1296,2025-11-21,Khaled Ibrahim,khaled.ibrahim14gmail.com,01517981789,Aswan,Home & Kitchen ,Coffee Maker,2,1500,,Fawry,Delivered,5
+ORD-1266,26-Aug-2025,Salma Nabil,salma.nabil16@gmail.com,01109997419,Cairo,Beauty,Perfume,4,1200,0%,Instapay,Delivered,
+ORD-1204,17/11/2025,Sara Mahmoud,sara.mahmoud31@gmail.com,01266513644,Luxor,Beauty,Shampoo,1,150,10%,Vodafone Cash,Delivered,4
+ORD-1470,2025-05-14,Hana Said,hana.said74@gmail.com,01022489056,Assiut,Home & Kitchen,Bed Sheet Set,1,650,0%,Instapay,Delivered,5
+ORD-1584,2025-12-16,Nour Fathy,nour.fathy24@gmail.com,01129563427,SUEZ,Home & Kitchen,Blender,5,900,,Credit Card,Delivered,5
+ORD-1307,2025-02-05,Mostafa Adel,mostafa.adel74@gmail.com,01013072407,Aswan,Beauty,Face Cream,2,350,5%,  fawry,Cancelled,
+ORD-1594,2025-02-08,Khaled Zaki,khaled.zaki15@gmail.com,01585369881,Port Said,Beauty,Hair Dryer,-2,800,20%,Credit Card,Delivered,1
+ORD-1364,16/03/2025,Tarek Fathy,tarek.fathy15@gmail.com,01223734151,suez,Electronics,Wireless Earbuds,2,850,20%,Vodafone Cash,Delivered,5
+ORD-1121,31/08/2025,Sara Said,sara.said70@gmail.com,01250882100, Port Said ,Beauty,Perfume,1,1200,10%,Vodafone Cash,Delivered,4
+ORD-1472,2025-05-14,Salma Said,salma.said61@gmail.com,01163816432,Mansoura,Books,Novel,2,180,,Instapay,Delivered,4
+ORD-1114,2025-11-21,Dina Nabil,dina.nabil76@gmail.com,01508086978,Suez,Beauty,Perfume,1,1200,20%,Vodafone Cash,Delivered,5
+ORD-1302,11-Jul-2025,Mostafa Hassan,mostafa.hassan33@gmail.com,01260125625,Mansoura,Books,Kids Story Book,two,120,5,Credit Card,Shipped,4
+ORD-1541,,Ali Mahmoud,ali.mahmoud30@gmail.com,01569893652,Mansoura,Electronics,Phone Case,2,120,,Cash on Delivery,Delivered,
+ORD-1448,2025-03-29,Youssef Ibrahim,youssef.ibrahim38@gmail.com,01221794281,Tanta,Electronics,Smart Watch,4,2200,20,Credit Card,Returned,5
+ORD-1304,,Rania Samir,rania.samir36@gmail.com,01085790647,Luxor,Electronics,Wireless Earbuds,1,850,20%,Vodafone Cash,Returned,1
+ORD-1144,2025-05-31,Khaled Said,khaled.said42@gmail.com,01118274485,Port Said,Beauty,Shampoo,5,150,,Instapay,Delivered,4
+ORD-1365,16/10/2025,Nour Adel,nour.adel21@gmail.com,015422294,Alexandria,Fashion,Sneakers,3,1100,,Instapay,Delivered,
+ORD-1219,2025-11-02,Youssef Samir,youssef.samir76@gmail.com,01530806958,Mansoura,Beauty,Shampoo,2,150,,Vodafone Cash,Shipped,5
+ORD-1374,2025-02-17,Mostafa Zaki,mostafa.zaki12@gmail.com,01116477251,luxor,Electronics,Phone Case,1,120,10%,Credit Card,Delivered,5
